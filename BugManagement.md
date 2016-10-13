@@ -40,7 +40,7 @@ This internal page contains guidelines for outside contributors helping with the
 | @fwi-odoo            | Ebay/Amazon integration, VOIP           |
 | @rim-odoo            | Shipping integration (DHL, Fedex, ...)  |
 | @dmo-odoo            | Odoo Apps, Website forms                |
-| @odony               | Security, Authentication, Access Rights, API compatibility |
+| @odony               | Security, Authentication, Access Rights, API compatibility, Server binary, command-line parameters |
 | ...                  | ... Feel free to amend...               |
 
 
