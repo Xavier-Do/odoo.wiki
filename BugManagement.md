@@ -45,8 +45,8 @@ This internal page contains guidelines for outside contributors helping with the
 
 
 # Pull Requests
-- Never merge them
-- You can close them without merging, with an explanation. You can close them and suggest resubmitting if they target the wrong branch (e.g. improvements proposed to a stable branch), or if they have zero chance of being ever accepted (e.g they touch hundreds of files for a useless improvement) [https://github.com/odoo/odoo/wiki/Contributing#what-does-stable-mean](https://github.com/odoo/odoo/wiki/Contributing#what-does-stable-mean) is the reference policy. Some other examples:
+- Never merge them, ask the R&D team to do it
+- You can close them without merging, with an explanation. You can suggest retargetting if they are on the wrong branch (e.g. improvements proposed to a stable branch). You can close them if they have zero chance of being ever accepted (e.g they touch hundreds of files for a useless improvement) [https://github.com/odoo/odoo/wiki/Contributing#what-does-stable-mean](https://github.com/odoo/odoo/wiki/Contributing#what-does-stable-mean) is the reference policy. Some other examples:
   - Coding styles / PEP8 changes should never be the subject of a PR 
   - A PR should address one single purpose and should be minimalistic.
 
