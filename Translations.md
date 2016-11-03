@@ -18,9 +18,9 @@ Transifex provides a web-based translation interface, which can be used to trans
 After registering on Transifex, you can access the translations for any Odoo project on the [**organisation page**](https://www.transifex.com/organization/odoo)
 
 Links to the current Odoo translations:
-* [Version 8.0](https://www.transifex.com/projects/p/odoo-8/)
-* [Version 9.0](https://www.transifex.com/projects/p/odoo-9/)
 * [Version 10.0](https://www.transifex.com/projects/p/odoo-10/)
+* [Version 9.0](https://www.transifex.com/projects/p/odoo-9/)
+* [Version 8.0](https://www.transifex.com/projects/p/odoo-8/)
 * [Development version](https://www.transifex.com/projects/p/odoo-master/)
 * [Documentation 9.0](https://www.transifex.com/projects/p/odoo-9-doc/)
 
@@ -57,8 +57,8 @@ When will my translations appear in the software (or in GitHub)?
 Submitted translations are then pulled regularly in the Odoo source code, and will therefore appear automatically in the source code of Odoo stable branches and Odoo installation packages ([nightly builds](https://nightly.odoo.com)).  
 The expected synchronization frequency is as follows:
 
- * **8.0** and **9.0:** weekly (on Sundays)
- * **7.0:** monthly
+ * **10.0** and **9.0:** weekly (on Sundays)
+ * **8.0:** monthly
 
 Is it possible to modify master terms in Odoo?
 ----------------------------------------------
