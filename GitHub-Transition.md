@@ -4,7 +4,7 @@ Please click on each topic to see more details.
 |  Topic                | Status           | Summary                                                       |
 |  -------------------- | ---------------  |  -------------------------------------------------------------|
 | [Source Code](#source-code)           |  <pre>Done</pre>     | All 3 bzr repos merged into 1 GitHub repo: [odoo](https://github.com/odoo/odoo), shrunk from 900MB to 400MB. <br/> 7.0 on LP might receive GitHub replays for a limited time. |
-| [Code Namespace](#code-namespace)    |  <pre>In Progress</pre>           | `import openerp` -> `import odoo` to be implemented with backwards-compatibility in v10 |
+| [Code Namespace](#code-namespace)    |  <pre>Done</pre>           | `import openerp` -> `import odoo` implemented with backwards-compatibility in v10 |
 | [Runbot](#runbot) |  <pre>Done</pre>     | For 7.0+: [runbot v8](http://runbot.odoo.com/runbot) with GitHub integration (auto-build PRs, tags with results, etc.) <br/> For 6.1-: [runbot v7](http://runbot.openerp.com) with Launchpad integration|
 | [Nightly](#nightly)            | <pre>Done</pre>      | Install packages for all versions now built from GitHub source, see [Nightly](http://nightly.odoo.com) (Debian/RPM/Source/Windows). | 
 | [Bug Reports](#bug-reports)   |  <pre>Done</pre>     | LP bugs stay on LP, but no new ones. New bugs = GitHub issues.<br/>Search old LP bugs via google or [here](https://bugs.launchpad.net/openobject).|
