@@ -1,5 +1,4 @@
-New Javascript guidelines
--------------------------
+# Javascript guidelines
 
 From v11, we introduce a new coding standard for Odoo Javascript code.  Here it
 is:
