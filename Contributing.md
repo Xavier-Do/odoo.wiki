@@ -59,17 +59,17 @@ Making Pull Requests
 Against which version should I submit a patch?
 ----------------------------------------------
 
-|What              |7.0|8.0|9.0|master|
-|------------------|---|---|---|------|
-|Bug fix           |✓  |✓  |✓  |❌     |
-|Localizations     |✓  |✓  |✓  |✓     |
-|Payment providers |❌  |✓  |✓  |✓     |
-|Shipping providers|❌  |❌  |✓  |✓     |
-|Unstable changes  |❌  |❌  |❌  |✓     |
+|What              |8.0|9.0|10.0|master|
+|------------------|---|---|----|------|
+|Bug fix           |✓  |✓  |✓   |❌     |
+|Localizations     |✓  |✓  |✓   |✓     |
+|Payment providers |✓  |✓  |✓   |✓     |
+|Shipping providers|❌  |✓  |✓   |✓     |
+|Unstable changes  |❌  |❌  |✓   |✓     |
 
 
 **Important:** **Please do NOT create pull requests with the same patch on multiple target branches.**
-Fixes made in LTS versions (currently 7.0, 8.0, 9.0) will be forward ported to later versions periodically. 
+Fixes made in LTS versions (currently 8.0, 9.0, 10.0) will be forward ported to later versions periodically. 
 
 Here is how you see/change the target branch for your PR:
 ![Submitting against the right version](https://raw.githubusercontent.com/odoo/odoo/master/doc/_static/pull-request-version.png)
