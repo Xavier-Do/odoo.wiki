@@ -65,7 +65,7 @@ Against which version should I submit a patch?
 |Localizations     |✓  |✓  |✓   |✓     |
 |Payment providers |✓  |✓  |✓   |✓     |
 |Shipping providers|❌  |✓  |✓   |✓     |
-|Unstable changes  |❌  |❌  |✓   |✓     |
+|Unstable changes  |❌  |❌  |❌   |✓     |
 
 
 **Important:** **Please do NOT create pull requests with the same patch on multiple target branches.**
