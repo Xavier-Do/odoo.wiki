@@ -33,6 +33,18 @@ you should use:
     if (...) { ... }
 ```
 
+* The `if-else` structure should be this one:
+
+```javascript
+    if (...) {
+        ...
+    } else if (...) {
+        ...
+    } else {
+        ...
+    }
+```
+
 * JS files should have a (soft) width limit of 80 chars width, and a hard limit of 100
 
 * Document every functions and every files, with the JSDoc style (see http://usejsdoc.org/)
