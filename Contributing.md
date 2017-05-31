@@ -134,6 +134,7 @@ Meaning of labels
 - **wishlist**: new feature, to discuss whether it will be integrated
 - **RD**: Internal pull request, work in progress (by Odoo R&D team)
 - **OE**: pull request created to solve an Odoo enterprise ticket
+- **RD Framework**: pull request or issue assigned to the framework team
 
 Credits
 -------
