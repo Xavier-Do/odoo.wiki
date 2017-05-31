@@ -5,6 +5,7 @@ is:
 
 ## Generic guidelines
 
+* variables should be camelcased (myVariable) instead of snakecased (my_variable)
 * Add `"use strict";` on top of every odoo JS module
 * Name all entities exported by a JS module.
 
