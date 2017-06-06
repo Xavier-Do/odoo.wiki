@@ -8,17 +8,17 @@ Rebase your feature branch, instead of merging mainline
 
 Squash branch instead of commit and mergge commit
 
-Une maniere simple de faire cette operation est d'utiliser cherry-pick:
+A simple way to do so is to use `cherry-pick`:
 
     $ git remote update   # load latest PR refs
     $ git cherry-pick <commit>
     $ git commit --amend  # fix commit message that usually sucks
 
-S'il y a plusieurs commits à merger de cette facon on peut faire:
+If there is more than one commit to merge, you can use:
 
     $ git cherry-pick <commit1> <commit2> ...
 
-en ordre chronologique, mais c'est souvent un signe qu'il faut rebaser/squasher les commits en un seul commit propre. La sequence devient donc:
+in the chronological order en order, but this is often an indication that the commits needs to rebase/squash the commits in a clean single one. The commands would then be:
 
     $ git remote update
     $ git cherry-pick <commit1> <commit2> ...
