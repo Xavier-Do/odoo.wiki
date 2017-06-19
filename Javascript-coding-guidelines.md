@@ -5,7 +5,7 @@ is:
 
 ## Generic guidelines
 
-* variables should be camelcased (myVariable) instead of snakecased (my_variable)
+* Variables should be camelcased (`myVariable`) instead of snakecased (`my_variable`)
 * Add `"use strict";` on top of every odoo JS module
 * Name all entities exported by a JS module.
 
@@ -13,7 +13,7 @@ So, instead of
 
 ```javascript
     return Widget.extend({
-        ...
+        // ...
     });
 ```
 
@@ -21,28 +21,28 @@ you should use:
 
 ```javascript
     var MyWidget = Widget.extend({
-        ...
+        // ...
     });
     return MyWidget;
 ```
 
-* There should be one space after every JS keyword, including `function`:
+* There should be one space after every JS keyword, including `function` (but not after function names):
 
 ```javascript
-    function (a, b) { ... }
-    function myFunction(a, b) { ... }
-    if (...) { ... }
+    function (a, b) { /*...*/ }
+    function myFunction(a, b) { /*...*/ }
+    if (a) { /*...*/ }
 ```
 
 * The `if-else` structure should be this one:
 
 ```javascript
-    if (...) {
-        ...
-    } else if (...) {
-        ...
+    if (a) {
+        // ...
+    } else if (b) {
+        // ...
     } else {
-        ...
+        // ...
     }
 ```
 
@@ -57,6 +57,7 @@ you should use:
      * When a save operation has been confirmed from the model, this method is
      * called.
      *
+     * @private
      * @override method from field manager mixin
      * @param {string} id
      */
