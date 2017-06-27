@@ -50,7 +50,7 @@ Making Pull Requests
 4. Match the style of the surrounding code, in terms of whitespace, wrapping, etc.
 5. There are restrictions on the kind of [changes allowed in stable series](#what-does-stable-mean)
 6. Explain **why** you are doing a change, not **what** (should be understandable from the diff)
-7. Do not use Pull Requests to update translations, this is done using an external system (See our [GitHub Transition](https://github.com/odoo/odoo/wiki/GitHub-Transition#translations) page for details) 
+7. Do not use Pull Requests to update translations, this is done using [an external system](https://github.com/odoo/odoo/wiki/Translations)
 8. Minimal commits! Rebase and squash your changes whenever you modify your PR and before submitting
 9. No conflicts! Rebase off the target branch just before submitting
 10. After [Runbot](http://runbot.odoo.com/runbot) verifies your PR, fix anything that breaks the tests
