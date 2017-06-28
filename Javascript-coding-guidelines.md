@@ -5,8 +5,8 @@ is:
 
 ## Generic guidelines
 
-* Variables should be camelcased (`myVariable`) instead of snakecased (`my_variable`)
 * Add `"use strict";` on top of every odoo JS module
+* Variables and functions should be camelcased (`myVariable`) instead of snakecased (`my_variable`)
 * Name all entities exported by a JS module.
 
 So, instead of 
@@ -50,25 +50,6 @@ you should use:
 
 * JS files should have a (soft) width limit of 80 chars width, and a hard limit of 100
 
-* Document every functions and every files, with the JSDoc style (see http://usejsdoc.org/)
-
-* For function overriding other functions, consider adding the tag `@override` in the JS Doc. Also, you can mention which method is overridden:
-
-```javascript
-    /**
-     * When a save operation has been confirmed from the model, this method is
-     * called.
-     *
-     * @private
-     * @override method from field manager mixin
-     * @param {string} id
-     */
-    _confirmSave: function (id) {
-```
-
-* There should be an empty line between the main function comments and the tags,
-  or parameter descriptions
-
 * Avoid introspection: don't build dynamically a method name and call it.  It is
   more fragile and more difficult to refactor
 
@@ -90,6 +71,27 @@ you should use:
 * Always use `this._super.apply(this, arguments);`
 
 * Keys in an object: ordered by alphabetic order
+
+## Documentation
+
+* Document every functions and every files, with the JSDoc style (see http://usejsdoc.org/)
+
+* For function overriding other functions, consider adding the tag `@override` in the JS Doc. Also, you can mention which method is overridden:
+
+```javascript
+    /**
+     * When a save operation has been confirmed from the model, this method is
+     * called.
+     *
+     * @private
+     * @override method from field manager mixin
+     * @param {string} id
+     */
+    _confirmSave: function (id) {
+```
+
+* There should be an empty line between the main function comments and the tags,
+  or parameter descriptions
 
 ## Widgets
 
@@ -119,3 +121,4 @@ you should use:
 
 * For the event handlers defined by the key `event` or `custom_events`, do not inline the function. Always add a string name, and add the definition in the handler section
 
+* Use `this.$(...)` instead of `this.$el.find(...)`
