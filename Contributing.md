@@ -143,4 +143,4 @@ Meaning of labels
 
 Credits
 -------
-Odoo uses [BrowserStack](http://www.browserstack.com) for cross-browser integration tests.
+Odoo uses [<img src="https://user-images.githubusercontent.com/9530767/27920040-a2bf106a-6273-11e7-8159-ddb672e0985a.png" alt="BrowserStack Logo" width="20"> BrowserStack](http://www.browserstack.com) for cross-browser integration tests.
