@@ -72,6 +72,18 @@ you should use:
 
 * Keys in an object: ordered by alphabetic order
 
+* no assignation hidden in a statement: 
+
+Replace 
+```javascript
+return (this.current = $.extend(true, {}, this.params));`
+```
+with 
+
+```javascript
+this.current = $.extend(true, {}, this.params));
+return this.current;
+```
 ## Documentation
 
 * Document every functions and every files, with the JSDoc style (see http://usejsdoc.org/)
