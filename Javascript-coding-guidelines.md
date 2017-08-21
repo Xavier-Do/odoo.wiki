@@ -110,6 +110,7 @@ is:
 
 * Add `"use strict";` on top of every odoo JS module
 * Variables and functions should be camelcased (`myVariable`) instead of snakecased (`my_variable`)
+* Do not name a variable `event`, use `ev`. This is to avoid bugs on non-Chrome browsers as Chrome is magically assigning a global `event` variable (so if you use the `event` variable without declaring it, it will be fine on chrome but crash on every other browser).
 * Name all entities exported by a JS module.
 
 So, instead of 
