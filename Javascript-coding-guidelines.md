@@ -1,9 +1,7 @@
-# Javascript guidelines
-
 From v11, we introduce a new coding standard for Odoo Javascript code.  Here it
 is:
 
-## Use a Linter
+# Use a Linter
 
 * A sample configuration for ESLint:
 ```json
@@ -106,7 +104,7 @@ is:
 }
 ```
 
-## Generic guidelines
+# Generic guidelines
 
 * Add `"use strict";` on top of every odoo JS module
 * Variables and functions should be camelcased (`myVariable`) instead of snakecased (`my_variable`)
@@ -188,7 +186,7 @@ with
 this.current = $.extend(true, {}, this.params));
 return this.current;
 ```
-## Documentation
+# Documentation
 
 * Document every functions and every files, with the JSDoc style (see http://usejsdoc.org/)
 
@@ -209,7 +207,7 @@ return this.current;
 * There should be an empty line between the main function comments and the tags,
   or parameter descriptions
 
-## Widgets
+# Widgets
 
 * Never use a reference to the parent widget
 
