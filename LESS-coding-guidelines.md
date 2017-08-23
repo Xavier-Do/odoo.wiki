@@ -18,6 +18,22 @@
 ```
 * Put a space between the selector and the opening `{`
 * Use "full" property when possible (use `margin` instead of `margin-top`)
+* Indentation should always be 4-spaces
+* Be careful when using a `,` in a hierarchy:
+```less
+    .o_class_a {
+        .o_class_b, .o_class_c {
+            .o_class_d {
+                // ...
+            }
+        }
+    }
+```
+Here, this will create only one CSS rule:
+```less
+.o_class_a .o_class_b .o_class_d, .o_class_a .o_class_c .o_class_d {}
+```
+But you still have to make sure that you really wanted the rule to be applied in both `.o_class_a .o_class_b` AND `.o_class_a .o_class_c` contexts.
 
 # Mixins
 
