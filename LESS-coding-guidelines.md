@@ -1,6 +1,6 @@
 # Generic rules
 
-* Order properties following the position - flex - display - size - margin - padding - border - background - font order (basically layout followed by style):
+* Order properties following the position - float - flex - display - size - margin - padding - border - background - font order (basically layout followed by style):
 ```less
     .o_my_class {
         position: relative;
