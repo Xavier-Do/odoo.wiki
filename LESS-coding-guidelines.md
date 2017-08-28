@@ -35,8 +35,7 @@ Here, this will create only one CSS rule:
 ```
 But you still have to make sure that you really wanted the rule to be applied in both `.o_class_a .o_class_b` AND `.o_class_a .o_class_c` contexts.
 
-* Do not create complex LESS hierarchy for nothing
-Use this:
+* Do not create complex LESS hierarchy for nothing; use this:
 ```less
     .o_class_a .o_class_b .o_class_c {
         display: block;
