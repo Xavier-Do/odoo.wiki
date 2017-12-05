@@ -19,7 +19,7 @@ This internal page contains guidelines for outside contributors helping with the
 | Name                 | Topic                                   |
 | ---                  | ---                                     |
 | @rco-odoo            | Framework/ORM                           |
-| @xmo-odoo            | CSV import, Documentation               |
+| @xmo-odoo            | CSV import, Documentation, Python 3     |
 | @qdp-odoo            | Accounting, Accounting reports          |
 | @jco-odoo            | Stock, MRP                              |
 | @gde-odoo            | Discuss, Web client                     |
