@@ -29,7 +29,7 @@ This internal page contains guidelines for outside contributors helping with the
 | @Gorash              | Website editor, QWeb assets             |
 | @jke-be              | CRM, website_(sale\|forum\|blog\|...)   |
 | @mart-e              | Translations, Access Rights, Documentation, Gamification |
-| @sle-odoo            | QWeb assets, Reports, Mobile apps, Install packages, Docker images  |
+| @sle-odoo            | QWeb assets, Reports, Mobile apps       |
 | @qsm-odoo            | LESS/CSS themes                         |
 | @KangOl              | Migrations, OAuth                       |
 | @dbo-odoo            | Subscriptions, Online Quotes            |
@@ -40,6 +40,7 @@ This internal page contains guidelines for outside contributors helping with the
 | @dmo-odoo            | Odoo Apps, Website forms                |
 | @odony               | Security, Authentication, Access Rights, API compatibility, Server binary, command-line parameters |
 | @pimodoo             | Point of Sale                           |
+| @d-fence             | Install packages, Docker images         |
 | ...                  | ... Feel free to amend...               |
 
 
