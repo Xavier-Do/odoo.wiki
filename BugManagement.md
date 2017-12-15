@@ -23,9 +23,10 @@ This internal page contains guidelines for outside contributors helping with the
 | @qdp-odoo            | Accounting, Accounting reports          |
 | @jco-odoo            | Stock, MRP                              |
 | @gde-odoo            | Discuss, Web client                     |
-| @aab-odoo            | Discuss, Web client, IM/Livechat v9, Docker images  |
-| @tde-odoo            | Mail, Porting modules to new API        |
-| @jem-odoo            | Porting modules to new API, timesheets  |
+| @aab-odoo            | Discuss, Web client, IM/Livechat, Docker images  |
+| @tde-odoo            | Mail, Services                          |
+| @jem-odoo            | Timesheets, Services                    |
+| @tivisse             | Services                                |
 | @Gorash              | Website editor, QWeb assets             |
 | @jke-be              | CRM, website_(sale\|forum\|blog\|...)   |
 | @mart-e              | Translations, Access Rights, Documentation, Gamification |
