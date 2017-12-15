@@ -134,9 +134,9 @@ Meaning of labels
 - **wishlist**: new feature, to discuss whether it will be integrated
 - **RD**: Internal pull request, work in progress (by Odoo R&D team)
 - **OE**: pull request created to solve an Odoo enterprise ticket
-- **Framework**: PR or issue assigned to the framework team (ORM, web,...)
-- **Accounting**: PR or issue assigned to the accounting team
-- **Logistic**: PR or issue assigned to the logistic team (warehouse management, mrp, pos,..)
+- **Framework**: PR or issue assigned to the framework team (ORM and web client)
+- **Accounting**: PR or issue assigned to the accounting team (account_*, l10n_*)
+- **Logistic**: PR or issue assigned to the logistic team (warehouse management, MRP, PoS, procurment..)
 - **Website**: PR or issue assigned to the website team (all website_* modules)
 - **Services**: PR or issue assigned to the services team (most of the other modules)
 
