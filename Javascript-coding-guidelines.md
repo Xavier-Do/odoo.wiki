@@ -99,7 +99,12 @@ is:
         "ZeroClipboard": false,
         "sessionStorage": false,
         "Node": false,
-        "history": false
+        "history": false,
+        "gapi": false,
+        "Event": false,
+        "Gravitec": false,
+        "navigator": false,
+        "OneSignal": false
     }
 }
 ```
