@@ -63,8 +63,6 @@ Against which version should I submit a patch?
 |------------------|---|---|----|----|------|
 |Bug fix           |❌  |✓  |✓   |✓   |❌     |
 |Localizations     |❌  |✓  |✓   |✓   |✓     |
-|Payment providers |❌  |✓  |✓   |✓   |✓     |
-|Shipping providers|❌  |✓  |✓   |✓   |✓     |
 |Unstable changes  |❌  |❌  |❌   |❌   |✓     |
 
 
