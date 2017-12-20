@@ -19,7 +19,7 @@ When reporting an issue or creating a pull request, please **use the following t
 
 Impacted versions:
  
- - 9.0
+ - 11.0
  
 Steps to reproduce:
  
@@ -59,17 +59,17 @@ Making Pull Requests
 Against which version should I submit a patch?
 ----------------------------------------------
 
-|What              |8.0|9.0|10.0|master|
-|------------------|---|---|----|------|
-|Bug fix           |✓  |✓  |✓   |❌     |
-|Localizations     |✓  |✓  |✓   |✓     |
-|Payment providers |✓  |✓  |✓   |✓     |
-|Shipping providers|❌  |✓  |✓   |✓     |
-|Unstable changes  |❌  |❌  |❌   |✓     |
+|What              |8.0|9.0|10.0|11.0|master|
+|------------------|---|---|----|----|------|
+|Bug fix           |❌  |✓  |✓   |✓   |❌     |
+|Localizations     |❌  |✓  |✓   |✓   |✓     |
+|Payment providers |❌  |✓  |✓   |✓   |✓     |
+|Shipping providers|❌  |✓  |✓   |✓   |✓     |
+|Unstable changes  |❌  |❌  |❌   |❌   |✓     |
 
 
 **Important:** **Please do NOT create pull requests with the same patch on multiple target branches.**
-Fixes made in LTS versions (currently 8.0, 9.0, 10.0) will be forward ported to later versions periodically. 
+Fixes made in LTS versions (currently 9.0, 10.0, 11.0) will be forward ported to later versions periodically. 
 
 Here is how you see/change the target branch for your PR:
 ![Submitting against the right version](https://raw.githubusercontent.com/odoo/odoo/master/doc/_static/pull-request-version.png)
@@ -104,7 +104,7 @@ How can I improve the documentation?
 ------------------------------------
 There is two documentations for Odoo. The [Technical](https://www.odoo.com/documentation/) and the [Functional](https://www.odoo.com/documentation/user/) documentation. Both are written in [reStructuredText](http://docutils.sourceforge.net/rst.html) and open to contributions.
 
-The technical is stored inside the [`doc` folder](https://github.com/odoo/odoo/tree/9.0/doc) and the user documentation is on a different repository [odoo/documentation-user](https://github.com/odoo/documentation-user).
+The technical is stored inside the [`doc` folder](https://github.com/odoo/odoo/tree/11.0/doc) and the user documentation is on a different repository [odoo/documentation-user](https://github.com/odoo/documentation-user).
 
 To correct or improve the documentation, simply create a pull request with your changes on the appropriate repository.
 
@@ -122,7 +122,7 @@ What is this Odoo-dev repository? Should I use it?
 
 The `odoo-dev/odoo` repository is an internal repository used by the R&D of Odoo to keep the main repository clean. If you are coming from Launchpad, this is the equivalent of the `~openerp-dev` repository.
 
-When forking Odoo to submit a patch, always use the `github.com/odoo/odoo` repository. Be also careful of the version you are branching as it will determine the history once the pull request will be realized (e.g.: `git checkout -b 8.0-my-branch odoo/8.0`).
+When forking Odoo to submit a patch, always use the `github.com/odoo/odoo` repository. Be also careful of the version you are branching as it will determine the history once the pull request will be realized (e.g.: `git checkout -b 11.0-my-branch odoo/11.0`).
 
 
 Meaning of labels
