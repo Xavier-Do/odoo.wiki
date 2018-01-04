@@ -136,7 +136,12 @@ Meaning of labels
 - **Accounting**: PR or issue assigned to the accounting team (account_, l10n_)
 - **Logistic**: PR or issue assigned to the logistic team (warehouse management, MRP, PoS, procurment..)
 - **Website**: PR or issue assigned to the website team (all website_* modules)
+- **Internationalization**: PR or issue about translating Odoo correctly
+- **Localization**: PR or issue about adapting Odoo to local rules (mainly the chart of accounts)
 - **Services**: PR or issue assigned to the services team (most of the other modules)
+- **web_editor**: PR or issue for the drag&drop website editor
+- **RFC**: Reserved label for Odoo asking feedback, usually for localization
+- **Security**: Reserved label for security announcements
 
 
 Credits
