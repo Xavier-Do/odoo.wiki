@@ -33,7 +33,6 @@ This internal page contains guidelines for outside contributors helping with the
 | @sle-odoo            | QWeb assets, Reports, Mobile apps       |
 | @qsm-odoo            | LESS/CSS themes                         |
 | @KangOl              | Migrations, OAuth                       |
-| @dbo-odoo            | Subscriptions, Online Quotes            |
 | @nim-odoo            | Sales, timesheets, purchase             |
 | @apr-odoo            | Usability, on-boarding                  |
 | @csn-odoo            | Accounting, Yodlee/Plaid integration    |
@@ -42,6 +41,7 @@ This internal page contains guidelines for outside contributors helping with the
 | @odony               | Security, Authentication, Access Rights, API compatibility, Server binary, command-line parameters |
 | @pimodoo             | Point of Sale                           |
 | @d-fence             | Install packages, Docker images         |
+| @amigrave @rim-odoo @icallhimtest @beledouxdenis | Odoo.sh |
 | ...                  | ... Feel free to amend...               |
 
 
