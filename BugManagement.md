@@ -23,7 +23,7 @@ This internal page contains guidelines for outside contributors helping with the
 | @qdp-odoo            | **Accounting**, Accounting reports          |
 | @lap-odoo            | **Accounting** + **Localizations**, **Logistics**   |
 | @jco-odoo            | **Logistics**, MRP                      |
-| @gde-odoo            | Discuss, Web client, Studio             |
+| @gde-odoo            | Discuss, Web client / JS Framework, Studio             |
 | @aab-odoo            | Discuss, Web client, IM/Livechat, Studio  |
 | @mge-odoo            | Web client, Studio                      |
 | @tde-banana-odoo     | CRM, Mail, **Services**                     |
