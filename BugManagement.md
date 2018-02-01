@@ -21,7 +21,7 @@ This internal page contains guidelines for outside contributors helping with the
 | @rco-odoo            | **Framework**, ORM                           |
 | @xmo-odoo            | CSV import, **Documentation**, Python 3 (**P3**) |
 | @qdp-odoo            | **Accounting**, Accounting reports          |
-| @lap-odoo            | **Accounting** + **Localizations**, **Logistics**   |
+| @lap-odoo            | **Accounting**, **Localizations** ([RFC](https://github.com/odoo/odoo/labels/RFC)), **Logistics**   |
 | @jco-odoo            | **Logistics**, MRP                      |
 | @gde-odoo            | Discuss, Web client / JS Framework, Studio             |
 | @aab-odoo            | Discuss, Web client, IM/Livechat, Studio  |
