@@ -20,27 +20,28 @@ This internal page contains guidelines for outside contributors helping with the
 | ---                  | ---                                     |
 | @rco-odoo            | Framework/ORM                           |
 | @xmo-odoo            | CSV import, Documentation, Python 3     |
-| @qdp-odoo            | Accounting, Accounting reports          |
-| @lap-odoo            | Accounting + Localizations, Logistics   |
-| @jco-odoo            | Stock, MRP                              |
-| @gde-odoo            | Discuss, Web client                     |
-| @aab-odoo            | Discuss, Web client, IM/Livechat, Docker images  |
-| @tde-banana-odoo     | CRM, Mail, Services                     |
-| @jem-odoo            | Timesheets, Services                    |
-| @tivisse             | Services                                |
-| @Gorash              | Website editor, QWeb assets             |
-| @jke-be              | website_(sale\|forum\|blog\|...)        |
-| @mart-e              | Translations, Access Rights, Documentation, Gamification |
-| @sle-odoo            | Logistics, MRP, Reports                 |
-| @adr-odoo            | Mobile Apps                             |
-| @qsm-odoo            | LESS/CSS themes, Web Editor             |
+| @qdp-odoo            | **Accounting**, Accounting reports          |
+| @lap-odoo            | **Accounting** + **Localizations**, **Logistics**   |
+| @jco-odoo            | **Logistics**, MRP                      |
+| @gde-odoo            | Discuss, Web client, Studio             |
+| @aab-odoo            | Discuss, Web client, IM/Livechat, Studio  |
+| @mge-odoo            | Web client, Studio                      |
+| @tde-banana-odoo     | CRM, Mail, **Services**                     |
+| @jem-odoo            | Timesheets, **Services**                    |
+| @tivisse             | **Services**                                |
+| @jke-be              | **website** _(sale\|forum\|blog\|...)        |
+| @mart-e              | **Internationalization**, Access Rights, Documentation, Gamification |
+| @sle-odoo            | **Logistics**, MRP, Reports                 |
+| @adr-odoo            | **Mobile App**                              |
+| @qsm-odoo            | LESS/CSS themes, **Web Editor**             |
 | @KangOl              | Migrations, OAuth                       |
-| @nim-odoo            | Sales, timesheets, purchase             |
-| @fgi-odoo            | Usability, on-boarding                  |
-| @csn-odoo            | Accounting, Yodlee/Plaid integration    |
+| @nim-odoo            | Sales, Timesheets, Purchase             |
+| @fgi-odoo            | Usability, On-boarding                  |
+| @csn-odoo            | **Accounting**, Yodlee/Plaid integration    |
 | @rim-odoo            | Shipping integration (DHL, Fedex, ...)  |
-| @dmo-odoo            | Odoo Apps, Website forms                |
-| @odony               | Security, Authentication, Access Rights, API compatibility, Server binary, command-line parameters |
+| @dmo-odoo            | Odoo Apps, Website forms, IAP           |
+| @rar-odoo            | Odoo Apps, IAP                          |
+| @odony               | **Security**, Authentication, Access Rights, Server binary, command-line parameters |
 | @pimodoo             | Point of Sale                           |
 | @d-fence             | Install packages, Docker images         |
 | @amigrave @rim-odoo @icallhimtest @beledouxdenis | Odoo.sh |
