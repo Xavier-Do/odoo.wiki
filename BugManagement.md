@@ -29,7 +29,7 @@ This internal page contains guidelines for outside contributors helping with the
 | @tde-banana-odoo     | CRM, Mail, **Services**                     |
 | @jem-odoo            | Timesheets, **Services**                    |
 | @tivisse             | **Services**                                |
-| @jke-be              | **website** _(sale\|forum\|blog\|...)        |
+| @jke-be              | **website** _(sale\|forum\|blog\|...), Payment Acquirers   |
 | @mart-e              | **Internationalization**, Access Rights, Documentation, Gamification |
 | @sle-odoo            | **Logistics**, MRP, Reports                 |
 | @adr-odoo            | **Mobile App**                              |
