@@ -21,20 +21,22 @@ This internal page contains guidelines for outside contributors helping with the
 | @rco-odoo            | Framework/ORM                           |
 | @xmo-odoo            | CSV import, Documentation, Python 3     |
 | @qdp-odoo            | Accounting, Accounting reports          |
+| @lap-odoo            | Accounting + Localizations, Logistics   |
 | @jco-odoo            | Stock, MRP                              |
 | @gde-odoo            | Discuss, Web client                     |
 | @aab-odoo            | Discuss, Web client, IM/Livechat, Docker images  |
-| @tde-odoo            | Mail, Services                          |
+| @tde-banana-odoo     | CRM, Mail, Services                     |
 | @jem-odoo            | Timesheets, Services                    |
 | @tivisse             | Services                                |
 | @Gorash              | Website editor, QWeb assets             |
-| @jke-be              | CRM, website_(sale\|forum\|blog\|...)   |
+| @jke-be              | website_(sale\|forum\|blog\|...)        |
 | @mart-e              | Translations, Access Rights, Documentation, Gamification |
-| @sle-odoo            | QWeb assets, Reports, Mobile apps       |
-| @qsm-odoo            | LESS/CSS themes                         |
+| @sle-odoo            | Logistics, MRP, Reports                 |
+| @adr-odoo            | Mobile Apps                             |
+| @qsm-odoo            | LESS/CSS themes, Web Editor             |
 | @KangOl              | Migrations, OAuth                       |
 | @nim-odoo            | Sales, timesheets, purchase             |
-| @apr-odoo            | Usability, on-boarding                  |
+| @fgi-odoo            | Usability, on-boarding                  |
 | @csn-odoo            | Accounting, Yodlee/Plaid integration    |
 | @rim-odoo            | Shipping integration (DHL, Fedex, ...)  |
 | @dmo-odoo            | Odoo Apps, Website forms                |
