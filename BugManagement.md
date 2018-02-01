@@ -18,8 +18,8 @@ This internal page contains guidelines for outside contributors helping with the
 
 | Name                 | Topic                                   |
 | ---                  | ---                                     |
-| @rco-odoo            | Framework/ORM                           |
-| @xmo-odoo            | CSV import, Documentation, Python 3     |
+| @rco-odoo            | **Framework**, ORM                           |
+| @xmo-odoo            | CSV import, **Documentation**, Python 3 (**P3**) |
 | @qdp-odoo            | **Accounting**, Accounting reports          |
 | @lap-odoo            | **Accounting** + **Localizations**, **Logistics**   |
 | @jco-odoo            | **Logistics**, MRP                      |
