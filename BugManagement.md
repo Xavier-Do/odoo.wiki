@@ -23,7 +23,7 @@ This internal page contains guidelines for outside contributors helping with the
 | @qdp-odoo            | **Accounting**, Accounting reports          |
 | @lap-odoo            | **Accounting**, **Localizations** ([RFC](https://github.com/odoo/odoo/labels/RFC)), **Logistics**   |
 | @jco-odoo            | **Logistics**, MRP                      |
-| @gde-odoo            | Discuss, Web client / JS Framework, Studio             |
+| @ged-odoo            | Discuss, Web client / JS **Framework**, Studio             |
 | @aab-odoo            | Discuss, Web client, IM/Livechat, Studio  |
 | @mge-odoo            | Web client, Studio                      |
 | @tde-banana-odoo     | CRM, Mail, **Services**                     |
