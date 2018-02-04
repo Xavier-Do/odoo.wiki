@@ -13,3 +13,5 @@ The version of wkhtmltopdf available in Debian/Ubuntu repositories does not supp
 * ``0.12.3[.*]``: not recommended.
   Known problems:
   - `--dpi` parameter still [broken](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/2156), see 0.12.2
+* ``0.12.4[.*] and later``: uncertain. Was [announced](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/2156#issuecomment-262456302) to include a fix for the ``--dpi`` bug (see 0.12.2) which [is better than the ``zoom`` workaround](https://github.com/odoo/odoo/pull/16385#issuecomment-297442859), but some users report that it is still broken.
+
