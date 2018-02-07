@@ -59,11 +59,11 @@ Making Pull Requests
 Against which version should I submit a patch?
 ----------------------------------------------
 
-|What              |8.0|9.0|10.0|11.0|master|
-|------------------|---|---|----|----|------|
-|Bug fix           |❌  |✓  |✓   |✓   |❌     |
-|Localizations     |❌  |✓  |✓   |✓   |✓     |
-|Unstable changes  |❌  |❌  |❌   |❌   |✓     |
+|What                              |8.0|9.0|10.0|11.0|master|
+|----------------------------------|---|---|----|----|------|
+|Bug fix                           |❌  |✓  |✓   |✓   |❌     |
+|Localizations                     |❌  |✓  |✓   |✓   |✓     |
+|Unstable change/Feature Request   |❌  |❌  |❌   |❌   |✓     |
 
 
 **Important:** **Please do NOT create pull requests with the same patch on multiple target branches.**
