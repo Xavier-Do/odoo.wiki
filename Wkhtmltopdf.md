@@ -2,7 +2,7 @@ The version of wkhtmltopdf available in Debian/Ubuntu repositories does not supp
 
 * ``0.12.0[.*]``: not recommended, minimal supported version as of Odoo 8.
   - Several known issues fixed in 0.12.1.
-* **``0.12.1[.*]``**: **recommended** version - In production on Odoo Online ([.deb](http://nightly.odoo.com/extra/) for Debian jessie).  
+* **``0.12.1[.*]``**: **recommended** version - In production on Odoo Online ([.deb](http://nightly.odoo.com/extra/) for Debian jessie, [.deb](http://nightly.odoo.com/deb/xenial/wkhtmltox-0.12.1_linux-trusty-amd64.deb) for Ubuntu Trusty/Xenial).  
   Known problems:
   - Some rare crashes during layout of multi-page tables (workaround: play with margins and/or dpi settings: 96, 100, 110dpi). Appears to be fixed in 0.12.2, but this version has worse problems.
   - Known exponential memory usage and file descriptors usage when rendering documents with many pages (500+). Workaround: increase fd limit with `ulimit`, remove header/footers (internal layout). Experimental horrible  patch: [split the long table in smaller chunks and use `pyPdf` to merge the pages](https://github.com/odoo-dev/odoo/commits/8.0-report-pagination-sle).
