@@ -1,6 +1,8 @@
 The version of wkhtmltopdf available in Debian/Ubuntu repositories does not support headers and footers (requires patched QT version), so it must be downloaded from the project's page.
 
-Moreover, as there is no official release of **0.12.1** for Debian Jessie in the [official downloads page](https://github.com/wkhtmltopdf/wkhtmltopdf/releases), we've built one [here](http://nightly.odoo.com/extra/). For Debian Stretch, please see the discussion [here](https://github.com/odoo/odoo/issues/14127).
+Moreover, as there is no official release of **0.12.1** for Debian Jessie in the [official downloads page](https://github.com/wkhtmltopdf/wkhtmltopdf/releases), we've built one [here](http://nightly.odoo.com/extra/). For Debian Stretch, please see the discussion [on issue #14127](https://github.com/odoo/odoo/issues/14127).
+
+# Version status
 
 * ``0.12.0[.*]``: not recommended, minimal supported version as of Odoo 8.
   - Several known issues fixed in 0.12.1.
