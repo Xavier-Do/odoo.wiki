@@ -19,4 +19,5 @@ Moreover, as there is no official release of **0.12.1** for Debian Jessie in the
   - `--dpi` parameter still [broken](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/2156), see 0.12.2
 * ``0.12.4[.*] and later``: uncertain. Was [announced](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/2156#issuecomment-262456302) to include a fix for the ``--dpi`` bug (see 0.12.2) which [is better than the ``zoom`` workaround](https://github.com/odoo/odoo/pull/16385#issuecomment-297442859). Some [users report](https://www.odoo-community.org/groups/contributors-15/contributors-56096?mode=date&date_begin=&date_end=) that it requires an extra option ``--disable-smart-shrinking`` to work as well as 0.12.1.  
 [Broken on mac OS](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/3241) (fix coming in 0.12.5).
+  - The [Odoo 11.0 Docker image](https://github.com/odoo/docker/blob/master/11.0/Dockerfile) is based on stretch and uses wkthmltopdf 0.12.4. Binary and libs are extracted in `/usr/local/{bin,lib}`.
 
