@@ -1,3 +1,5 @@
+Since saas-11.4 (master), we are not using LESS anymore. Be sure to check these guidelines instead: https://github.com/odoo/odoo/wiki/SCSS-coding-guidelines
+
 # Generic rules
 
 * Order properties following the position - float - flex - display - size - margin - padding - border - background - font order (basically layout followed by style):
