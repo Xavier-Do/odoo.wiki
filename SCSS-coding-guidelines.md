@@ -75,7 +75,7 @@ When you want to style some stuff, here are the steps you *must* follow:
 3. If required, create a SCSS file for your app. Try to style only elements found by their classnames (avoid styling element found by ID or tag name). Classnames should follow the convention:
     - o_<app_name>_... where <app_name> is the name of your app (this is skipped for "standard" app like web and website)
 
-If your app will need scss variables to control the style, you may want to split your scss files. Indeed, there are particular sub-assets templates that are designed to contain variables only. This would allow your app to be better customized by a sub-application. Indeed, unlike in LESS, SCSS variables are not lazy loaded.
+If your app will need scss variables to control the style, you may want to split your scss files. Indeed, there are particular sub-assets templates that are designed to contain variables only. This would allow your app to be customized by a sub-application. Indeed, unlike in LESS, SCSS variables are not lazy loaded.
 
 - `web._assets_utils`: regroups the mixins and functions which *can*
   (and so should) be available in every asset bundle
