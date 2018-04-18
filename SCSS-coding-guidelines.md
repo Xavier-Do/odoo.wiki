@@ -1,10 +1,10 @@
 # Generic rules
 
 * Order properties following the position - float - flex - display - size - margin - padding - border - background - font order (basically layout followed by style):
-```less
+```scss
     .o_my_class {
         position: relative;
-        .o-flex(1, 1, auto);
+        @include o-flex(1, 1, auto);
         display: block;
         width: 200px;
         height: 150px;
@@ -20,7 +20,7 @@
 * Use "full" property when possible (use `margin` instead of `margin-top`)
 * Indentation should always be 4-spaces
 * Be careful when using a `,` in a hierarchy:
-```less
+```scss
     .o_class_a {
         .o_class_b, .o_class_c {
             .o_class_d {
@@ -30,13 +30,13 @@
     }
 ```
 Here, this will create only one CSS rule:
-```less
+```scss
 .o_class_a .o_class_b .o_class_d, .o_class_a .o_class_c .o_class_d {}
 ```
 But you still have to make sure that you really wanted the rule to be applied in both `.o_class_a .o_class_b` AND `.o_class_a .o_class_c` contexts.
 
 * Do not create complex LESS hierarchy for nothing; use this:
-```less
+```scss
     .o_class_a .o_class_b .o_class_c {
         display: block;
         .o_class_d {
@@ -45,7 +45,7 @@ But you still have to make sure that you really wanted the rule to be applied in
     }
 ```
 instead of this:
-```less
+```scss
     .o_class_a {
         .o_class_b {
             .o_class_c {
@@ -60,19 +60,8 @@ instead of this:
 
 # Mixins
 
-* Use mixins when possible (see utils.less file). In particular, there are mixins for the flex properties.
-* Avoid using mixins to style an element like another
-```less
-.o_class_a {
-    display: block;
-}
-.o_class_b {
-    .o_class_a;
-    width: 200px;
-}
-```
-In this example, the `display` property will be repeated for no good reason. In that case, it will be better to add the `o_class_a` class on elements which have the `o_class_b` class in HTML. Another more elegant solution but that is not yet used in Odoo would be to use the extend feature in that case (see http://lesscss.org/features/#extend-feature).
-* Do not use the `.square` mixin, the name is confusing.
+* Use mixins when possible (see utils.scss file). In particular, there are mixins for the flex properties.
+* Do not use the `square` mixin, the name is confusing.
 
 # Flex
 
@@ -81,7 +70,7 @@ Flex is great but remember it is not a great idea to use it on every DOM element
 # Styling
 
 When you want to style some stuff, here are the steps you *must* follow:
-1. Check if there is a standard Odoo (+ bootstrap) layout / set of classes that would style your DOM the way you want it. In that case, there is not any LESS to declare. Just use the right layout and classes.
+1. Check if there is a standard Odoo (+ bootstrap) layout / set of classes that would style your DOM the way you want it. In that case, there is not any SCSS to declare. Just use the right layout and classes.
 2. Check if there is an Odoo app which uses a style which looks the same as the one you want. If this is the case, there should be a way to share this style in a common app (even in web, check with the framework team).
-3. If required, create a LESS file for your app. Try to style only elements found by their classnames (avoid styling element found by ID or tag name). Classnames should follow the convention:
+3. If required, create a SCSS file for your app. Try to style only elements found by their classnames (avoid styling element found by ID or tag name). Classnames should follow the convention:
     - o_<app_name>_... where <app_name> is the name of your app (this is skipped for "standard" app like web and website)
