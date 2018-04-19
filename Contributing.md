@@ -52,8 +52,8 @@ If you have a code error (a.k.a. traceback), do include it in your bug report us
     ```
 If you are reporting some client-side failure and you include client-side logs, **you must enable the developer mode with assets before you paste the logs**:
 
-    In Odoo >= 10.0: Go to `Settings > Activate the developer mode (with assets)`.
-    In Odoo < 10.0: Click on your user menu (top right corner) `> About > Activate the developer mode`.
+* In Odoo >= 10.0: Go to `Settings > Activate the developer mode (with assets)`.
+* In Odoo < 10.0: Click on your user menu (top right corner) `> About > Activate the developer mode`.
 
 Otherwise, your logs would come from the compressed version of the ECMAScript (a.k.a. JavaScript) sources, which means they would be **completely useless**.
 
