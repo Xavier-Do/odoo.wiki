@@ -40,7 +40,22 @@ For web or rendering issues, do not forget to specify the operating system and b
 
 When appropriate please provide screenshots and/or screencast demonstrating the issue.
 
-Don't forget that a bug obvious to you may not be to others (maybe not using the same modules, etc.), don't neglect reproducing conditions !
+Don't forget that a bug obvious to you may not be to others (maybe not using the same modules, etc.), **don't neglect reproducing conditions** !
+
+## Tracebacks
+
+If you have a code error (a.k.a. traceback), do include it in your bug report using code marks (not a screenshot!).
+
+    ```
+    Traceback (most recent call last):
+    ...
+    ```
+If you are reporting some client-side failure and you include client-side logs, **you must enable the developer mode with assets before you paste the logs**:
+
+    In Odoo >= 10.0: Go to `Settings > Activate the developer mode (with assets)`.
+    In Odoo < 10.0: Click on your user menu (top right corner) `> About > Activate the developer mode`.
+
+Otherwise, your logs would come from the compressed version of the ECMAScript (a.k.a. JavaScript) sources, which means they would be **completely useless**.
 
 Making Pull Requests
 --------------------
