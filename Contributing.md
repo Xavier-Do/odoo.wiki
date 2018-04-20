@@ -113,6 +113,16 @@ The translations are managed on a different platform than GitHub and synchronise
 
 The translations are currently handled on Transifex. See [Translations](https://github.com/odoo/odoo/wiki/Translations) page for details.
 
+How should I handle translatable content?
+-----------------------------------------
+In **stable versions**:
+* You MUST NOT modify existing terms (even to fix a typo) as it would break existing translations for people fetching the new source code.
+* You MAY add or delete existing terms but then MUST modify the related `.pot` file. Adding new terms is however NOT RECOMMENDED as may bring inconsistencies before being translated.
+
+Corrections of the source terms should only be done in master version. If you want to correct a message in stable version (e.g. correct a typo), you can create a English -> English translation.
+
+New releases will have a stabilization period of a couple of month when modifications of source terms is tolerated.
+
 How can I improve the documentation?
 ------------------------------------
 There is two documentations for Odoo. The [Technical](https://www.odoo.com/documentation/) and the [Functional](https://www.odoo.com/documentation/user/) documentation. Both are written in [reStructuredText](http://docutils.sourceforge.net/rst.html) and open to contributions.
