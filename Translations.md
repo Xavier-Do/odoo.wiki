@@ -83,6 +83,7 @@ For a better translation, it is often useful to know the context in which a term
 ![transifex-occurence](https://cloud.githubusercontent.com/assets/564822/10880029/25b58cf0-8158-11e5-89d7-67908af4fdf4.png)
 
 **Resource**: the module the term comes from, in above example, the "sale" module.
+
 **Occurrence**: the reference (or list of references) where this term is used. Here is a few example of references used in Odoo 9.0:
   * model:ir.model.**fields**,field_description:purchase.field_purchase_order_date_order _the label of the field date_order from a purchase order_
   * model:ir.ui.**view**,arch_db:sale.view_order_form _the content of the view of the sale order_
