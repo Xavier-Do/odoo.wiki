@@ -90,7 +90,6 @@ is:
         "Option": false,
         "py": false,
         "XMLHttpRequest": false,
-        "setTimeout": false,
         "clearTimeout": false,
         "setInterval": false,
         "clearInterval": false,
