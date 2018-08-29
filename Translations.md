@@ -4,7 +4,7 @@ Translating Odoo
 Within Odoo source code, all translatable terms (master terms) are written in international English (language code en_US). The administrator of an Odoo instance can load additional languages from the official translations.
 As a result, the corresponding translations of all installed modules will be loaded in the database, and used to replace the default English terms in the application interface for users changing their preferred language.
 
-The easiest way to translate Odoo is to use the dedicated Translation interface on [Transifex](https://transifex.com).
+The easiest way to translate Odoo is to use the dedicated Translation interface on [Transifex](https://transifex.com/odoo/public).
 Please read the general [Transifex Documentation](http://docs.transifex.com/) before writing your first translation, as it includes very important advice for new translators.
 
 Translating with Transifex
@@ -14,6 +14,8 @@ Transifex provides a web-based translation interface, which can be used to trans
 * Offers a Translation Memory that automatically translates similar terms present in other versions and modules
 * Provides collaborative reviewing features, and allows marking the terms that one thinks should be reviewed by other translators
 * Automatically synchronized with the source code files (.pot) containing the translations, removing the the need for manual updates
+
+![transifex-join](https://user-images.githubusercontent.com/564822/44791036-05c9dd80-aba1-11e8-8918-b6372ceebbb7.png)
 
 After registering on Transifex, you can access the translations for any Odoo project on the [**organisation page**](https://www.transifex.com/organization/odoo)
 
@@ -26,6 +28,8 @@ Links to the current Odoo translations:
 * [Documentation 11.0](https://www.transifex.com/projects/p/odoo-11-doc/)
 * [Documentation 10.0](https://www.transifex.com/projects/p/odoo-10-doc/)
 
+![transifex-project](https://user-images.githubusercontent.com/564822/44791066-19754400-aba1-11e8-91cc-f97fc86f74b8.png)
+
 Translation teams on Transifex
 ------------------------------
 Every language is managed by a dedicated translation team. Anyone is free to join any translation team at any point.
@@ -36,10 +40,39 @@ Within each team, members can have different roles:
 
 Translators submit translation suggestions for any language and need the validation of reviewers before their translations are used in Odoo.
 
-If your language is not yet present in the [list of languages](https://www.transifex.com/projects/p/odoo-8/) and you are motivated enough to manage the team, you can request the addition of this language (link on the list of languages).
-We accept localized versions of a language (e.g. `fr_BE`) but only to store the terms different than the master language (`fr`). Do not request the addition of a localized version for the main country (e.g. no need for a `fr_FR` or `de_DE`).
+If your language is not yet present in the [list of languages](https://www.transifex.com/odoo/teams/41243/) and you are motivated enough to manage the team, you can request the addition of this language (link on the list of languages).
+Do not request the addition of a localized version for the main country (e.g. no need for a `fr_FR` or `de_DE`) or localized version of a language  (e.g. `fr_BE`). We accept localized versions of a language but only to store the terms different than the master language (e.g. `fr`) and this should be submitted through a pull request on this repository.
 
 If no Coordinator is assigned to a language team, [contact us](https://www.transifex.com/messages/compose/mart_e/) to require the appointment of a coordinator.
+
+How to determine where a term comes from when in Odoo?
+------------------------------------------------------
+Install the module named **Transifex Integration** in your Odoo database. This adds a column **Transifex** in the tree view of the translations.
+
+![odoo-translate-transifex-fs8](https://user-images.githubusercontent.com/564822/44792359-0617a800-aba4-11e8-9248-03cca2c894e8.png)
+
+If a specific term from a view (e.g. a label) can not be found, use the action **Technical Translation** from the view where the term is present to access the list of translations from the displayed fields.
+
+![technical-translation-fs8](https://user-images.githubusercontent.com/564822/44791653-64438b80-aba2-11e8-8d7b-953ff2058f9b.png)
+
+How to determine where a term comes from when in Transifex?
+-----------------------------------------------------------
+For a better translation, it is often useful to know the context in which a term is used. While this part requires more technical knowledge of Odoo, it can be useful to check Transifex indicates the source of the term. For this, check the **More info** section in the interface.
+
+![transifex-occurence](https://cloud.githubusercontent.com/assets/564822/10880029/25b58cf0-8158-11e5-89d7-67908af4fdf4.png)
+
+**Resource**: the module the term comes from, in above example, the "sale" module.
+
+**Occurrence**: the reference (or list of references) where this term is used. Here is a few example of references used in Odoo 9.0:
+  * model:ir.model.**fields**,field_description:purchase.field_purchase_order_date_order _the label of the field date_order from a purchase order_
+  * model:ir.ui.**view**,arch_db:sale.view_order_form _the content of the view of the sale order_
+  * model:ir.ui.**menu**,name:account.menu_finance_entries: _the name of the finance menu_
+  * model:ir.**filters**,name:crm.filter_usa_lead: _the search filter for leads from USA_
+  * **selection**:calendar.event,week_list:0 _one of the possible value in a selection field of calendar_
+  * **code**:addons/hr/hr.py:119: _a message triggered inside the python code, typically an error message for the user. The path `addons/hr/hr.py:119` indicates the file of hr module and line 119 where this code is executed._
+
+But in the end, the best way is often to check on a Odoo instance directly. To do so, the easiest is probably to use the [Runbot](http://runbot.odoo.com/runbot), where you can test the different Odoo installations with all modules installed.
+
 
 Can I use my own translation software?
 --------------------------------------
@@ -76,24 +109,6 @@ Some countries  (e.g. Belgium or Switzerland) have multiple official languages a
 * Find or create the translation inside the localization `i18n_extra`folder (e.g. the Dutch translations of `l10n_be` will be in `addons/l10n_be/i18n_extra/nl_BE.po`). If not present a template file (`.pot`) should be present to create the new translation.
 * Open the file using an external translation tool (e.g. [Poedit](https://poedit.net/)) and start translating
 * Once the translation done, [create a Pull Request](https://github.com/odoo/odoo/wiki/Contributing#making-pull-requests) to submit your translations
-
-How to determine where a term comes from?
------------------------------------------
-For a better translation, it is often useful to know the context in which a term is used. While this part requires more technical knowledge of Odoo, it can be useful to check Transifex indicates the source of the term.
-
-![transifex-occurence](https://cloud.githubusercontent.com/assets/564822/10880029/25b58cf0-8158-11e5-89d7-67908af4fdf4.png)
-
-**Resource**: the module the term comes from, in above example, the "sale" module.
-
-**Occurrence**: the reference (or list of references) where this term is used. Here is a few example of references used in Odoo 9.0:
-  * model:ir.model.**fields**,field_description:purchase.field_purchase_order_date_order _the label of the field date_order from a purchase order_
-  * model:ir.ui.**view**,arch_db:sale.view_order_form _the content of the view of the sale order_
-  * model:ir.ui.**menu**,name:account.menu_finance_entries: _the name of the finance menu_
-  * model:ir.**filters**,name:crm.filter_usa_lead: _the search filter for leads from USA_
-  * **selection**:calendar.event,week_list:0 _one of the possible value in a selection field of calendar_
-  * **code**:addons/hr/hr.py:119: _a message triggered inside the python code, typically an error message for the user. The path `addons/hr/hr.py:119` indicates the file of hr module and line 119 where this code is executed._
-
-But in the end, the best way is often to check on a Odoo instance directly. To do so, the easiest is probably to use the [Runbot](http://runbot.odoo.com/runbot), where you can test the different Odoo installations with all modules installed.
 
 Translations License
 --------------------
