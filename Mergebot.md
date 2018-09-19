@@ -8,6 +8,9 @@ The merge bot is a tool to orchestrate pull requests merging into the stable bra
 
 Odoo workflow
 -------------
+### For a developer
+
+### For a reviewer
 
 Available Commands
 ------------------
