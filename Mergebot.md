@@ -104,7 +104,7 @@ To avoid comments spam, Robodoo updates the PR's tag in response to the events i
 * if robodoo has noticed and loaded the PR, it's tagged as "seen 🙂"
 * if robodoo has seen the various statuses being valid (mostly runbot), it's tagged as "CI 🤖"
 * if robodoo has seen a review by a user with review rights, it's tagged as "r+ 👌"
-* if you close the PR, all tax except "seen 🙂" are removed and it's tagged as "closed 💔"
+* if you close the PR, all tags except "seen 🙂" are removed and it's tagged as "closed 💔"
 * when robodoo tries to merge the PR, it's tagged as "merging 👷"
 * when robodoo successfully merged the PR, the previous tag is removed, the PR is closed and tagged as "merged 🎉"
 * when robodoo could not merge the PR, or some statuses failed after merging, all tags are removed except "seen 🙂" and the PR is tagged as "error 🙅"
