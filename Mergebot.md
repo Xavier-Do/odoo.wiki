@@ -17,7 +17,7 @@ Odoo workflow
 5. Ask a review to one of the authorized reviewer 
 
 ### For a reviewer
-1. Review the pull request with "Approve"
+1. Review the pull request with "Approve" (or use the `review` command) if all of the above are correct
 
 Available Commands
 ------------------
