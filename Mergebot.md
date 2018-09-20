@@ -22,6 +22,26 @@ Odoo workflow
 Available Commands
 ------------------
 
+A command string is a line starting with the mergebot's name (**robodoo**) and followed by various commands.
+
+* **retry**
+
+  resets a PR in error mode to ready for staging
+
+  can be used by a reviewer or the PR author to re-stage the PR after
+  it's been updated or the target has been updated & fixed.
+
+* **r(review)+**
+
+  approves a PR, can be used by a reviewer or delegate reviewer
+
+  submitting an "approve" review implicitly r+'s the PR
+
+* **r(eview)-**
+
+  removes approval from a PR, allows un-reviewing a PR in error (staging
+  failed) so it can be updated and re-submitted
+
 Examples
 --------
 
