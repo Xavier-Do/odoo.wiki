@@ -109,4 +109,4 @@ To avoid comments spam, Robodoo updates the PR's tag in response to the events i
 * when robodoo successfully merged the PR, the previous tag is removed, the PR is closed and tagged as "merged 🎉"
 * when robodoo could not merge the PR, or some statuses failed after merging, all tags are removed except "seen 🙂" and the PR is tagged as "error 🙅"
 
-Updating a PR (pushing or push-forcing) will revert the "CI 🤖" and "r+ 👌" tags, and any tag depending on them.
+Updating a PR (pushing or push-forcing) will revert the "CI" and "r+" tags, and any tag depending on them.
