@@ -42,6 +42,25 @@ A command string is a line starting with the mergebot's name (**robodoo**) and f
   removes approval from a PR, allows un-reviewing a PR in error (staging
   failed) so it can be updated and re-submitted
 
+* **delegate+/delegate=<users>**
+  adds either PR author or the specified (github) users as authorised
+
+  reviewers for this PR. `<users>` is a comma-separated list of
+  github usernames (no @), can be used by reviewers
+
+* **p(riority)=2|1|0**
+
+  sets the priority to normal (2), pressing (1) or urgent (0),
+  lower-priority PRs are selected first and batched together, can be
+  used by reviewers
+
+* **rebase-**
+
+  the default merge mode is to rebase and merge the PR into the
+  target, however for some situations this is not suitable and
+  a regular merge is necessary; this command toggles rebasing
+  mode off (and thus back to a regular merge)
+
 Examples
 --------
 
