@@ -11,7 +11,7 @@ Odoo workflow
 ### For a developer
 
 1. Create your PR
-2. Squash appropriate commits to keep only meaningful one
+2. Squash appropriate commits to keep only meaningful ones
 3. Write commit messages respecting the [commit guidelines](https://www.odoo.com/documentation/11.0/reference/guidelines.html#commit-message-structure)
 4. If your PR contains more than one commit, clean the pull request description to match the [commit guidelines](https://www.odoo.com/documentation/11.0/reference/guidelines.html#commit-message-structure) too (it will be used as the merge commit message)
 5. Ask a review to one of the authorized reviewer 
@@ -64,3 +64,34 @@ A command string is a line starting with the mergebot's name (**robodoo**) and f
 Examples
 --------
 
+### Simple
+
+1. @alice creates a PR, write a good commit message and asks a review to @bob
+2. @bob approve the PR or write a message
+   
+   > robodoo review+
+3. @robodoo rebase and merges the PR
+
+### Delegation
+
+1. @alice creates a PR, write a good commit message and asks a review to @bob
+2. @bob is not certain of the content and would like a second opinion from @carol (who is not an authorized reviewer)
+
+   > robodoo delegate=carol
+3. @carol agrees with the PR and approve
+
+   > rodoo r+ :+1: 
+4. @robodoo rebase and merges the PR
+
+### Error
+
+1. @alice creates a PR, write a good commit message and asks a review to @bob
+2. @bob approve the PR
+3. @robodoo tries to merge it but it fails (e.g. test fail or conflict after rebase); he posts a message on PR
+
+   > Staging failed: ci/runbot failed on 4a0b13ed923
+4. @alice corrects the PR
+5. @bob ask to retry
+
+   > robodoo retry please
+6. @robodoo rebase and merges the PR
