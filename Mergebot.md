@@ -100,7 +100,7 @@ Examples
 
 1. @alice (community member) creates a PR and asks a review to @bob
 2. @bob (reviewer) wants to slightly clean the PR to apply code/commit [guidelines](https://www.odoo.com/documentation/11.0/reference/guidelines.html)
-3. As @alice implicitly gave commit rights in her branch when creating the PR, @bob can add the remote, fetch and checkout the branch (or, if he is lazy, use [an alias](https://github.com/mart-e/odoo-scripts/blob/cdb24844d02e5b9e6ff20351a8d423740e402d50/git/config#L25-L63) to set in his `~/.gitconfig` to do the same)
+3. As @alice, by default, [allows commits](https://blog.github.com/2016-09-07-improving-collaboration-with-forks/) in her branch when creating the PR, @bob can add the remote, fetch and checkout the branch (or, if he is lazy, use [an alias](https://github.com/mart-e/odoo-scripts/blob/cdb24844d02e5b9e6ff20351a8d423740e402d50/git/config#L25-L63) to set in his `~/.gitconfig` to do the same)
 
     > ```
     > $ git get-br alice:11.0-awesome-fix
