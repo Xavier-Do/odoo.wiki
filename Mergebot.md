@@ -31,7 +31,7 @@ A command string is a line starting with the mergebot's name (**robodoo**) and f
   can be used by a reviewer or the PR author to re-stage the PR after
   it's been updated or the target has been updated & fixed.
 
-* **r(review)+**
+* **r(eview)+**
 
   approves a PR, can be used by a reviewer or delegate reviewer
 
