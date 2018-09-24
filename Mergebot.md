@@ -80,7 +80,7 @@ Examples
    > robodoo delegate=carol
 3. @carol agrees with the PR and approve
 
-   > rodoo r+ :+1: 
+   > robodoo r+ :+1: 
 4. @robodoo rebase and merges the PR
 
 ### Error
