@@ -96,6 +96,22 @@ Examples
    > robodoo retry please
 6. @robodoo rebase and merges the PR
 
+### Merge a community's contribution
+
+1. @alice (community member) creates a PR and asks a review to @bob
+2. @bob (reviewer) wants to slightly clean the PR to apply code/commit [guidelines](https://www.odoo.com/documentation/11.0/reference/guidelines.html)
+3. As @alice implicitly gave commit rights in her branch when creating the PR, @bob can add the remote, fetch and checkout the branch (or, if he is lazy, use [an alias](https://github.com/mart-e/odoo-scripts/blob/master/git/config#L25-L63) to set in his `~/.gitconfig` to do the same)
+
+    > ```
+    > $ git get-br alice:11.0-awesome-fix
+    > $ git commit --amend
+    > $ git push --force-with-lease alice 11.0-awesome-fix
+    > ```
+
+4. Once the PR is ready, @bob approves the amended version
+
+     > robodoo review+
+
 Feedback
 --------
 
