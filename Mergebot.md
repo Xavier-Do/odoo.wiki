@@ -67,10 +67,10 @@ Examples
 ### Simple
 
 1. @alice creates a PR, write a good commit message and asks a review to @bob
-2. @bob approve the PR or write a message
+2. @bob approves the PR or writes a message
    
    > robodoo review+
-3. @robodoo rebase and merges the PR
+3. @robodoo rebases and merges the PR
 
 ### Delegation
 
@@ -78,28 +78,28 @@ Examples
 2. @bob is not certain of the content and would like a second opinion from @carol (who is not an authorized reviewer)
 
    > robodoo delegate=carol
-3. @carol agrees with the PR and approve
+3. @carol agrees with the PR and approves
 
    > robodoo r+ :+1: 
-4. @robodoo rebase and merges the PR
+4. @robodoo rebases and merges the PR
 
 ### Error
 
-1. @alice creates a PR, write a good commit message and asks a review to @bob
-2. @bob approve the PR
-3. @robodoo tries to merge it but it fails (e.g. test fail or conflict after rebase); he posts a message on PR
+1. @alice creates a PR, writes a good commit message and asks a review to @bob
+2. @bob approves the PR
+3. @robodoo tries to merge it but it fails (e.g. test fail or conflict after rebase); it posts a message on PR
 
    > Staging failed: ci/runbot failed on 4a0b13ed923
 4. @alice corrects the PR
-5. @bob ask to retry
+5. @bob asks to retry
 
    > robodoo retry please
-6. @robodoo rebase and merges the PR
+6. @robodoo rebases and merges the PR
 
 ### Merge a community's contribution
 
 1. @alice (community member) creates a PR and asks a review to @bob
-2. @bob (reviewer) wants to slightly clean the PR to apply code/commit [guidelines](https://www.odoo.com/documentation/11.0/reference/guidelines.html)
+2. @bob (reviewer) wants to slightly clean up the PR to apply code/commit [guidelines](https://www.odoo.com/documentation/11.0/reference/guidelines.html)
 3. As @alice, by default, [allows commits](https://blog.github.com/2016-09-07-improving-collaboration-with-forks/) in her branch when creating a PR, @bob can add the remote, fetch and checkout the branch (or, if he is lazy, use [an alias](https://github.com/mart-e/odoo-scripts/blob/80eb6d241dc5bbaff09b4442be91b1823e87c4e6/git/config#L25-L63) to set in his `~/.gitconfig` to do the same)
 
     > ```
@@ -112,18 +112,18 @@ Examples
 
      > robodoo review+
 
-5. @robodoo rebase and merges the PR
+5. @robodoo rebases and merges the PR
 
 Feedback
 --------
 
 To avoid comments spam, Robodoo updates the PR's tag in response to the events it notices or cares about:
 
-* if robodoo has noticed and loaded the PR, it's tagged as "seen 🙂"
-* if robodoo has seen the various statuses being valid (mostly runbot), it's tagged as "CI 🤖"
-* if robodoo has seen a review by a user with review rights, it's tagged as "r+ 👌"
-* if you close the PR, all tags except "seen 🙂" are removed and it's tagged as "closed 💔"
-* when robodoo tries to merge the PR, it's tagged as "merging 👷"
+* if robodoo has noticed and loaded the PR, it is tagged as "seen 🙂"
+* if robodoo has seen the various statuses being valid (mostly runbot), it is tagged as "CI 🤖"
+* if robodoo has seen a review by a user with review rights, it is tagged as "r+ 👌"
+* if you close the PR, all tags except "seen 🙂" are removed and it is tagged as "closed 💔"
+* when robodoo tries to merge the PR, it is tagged as "merging 👷"
 * when robodoo successfully merged the PR, the previous tag is removed, the PR is closed and tagged as "merged 🎉"
 * when robodoo could not merge the PR, or some statuses failed after merging, all tags are removed except "seen 🙂" and the PR is tagged as "error 🙅"
 
