@@ -112,6 +112,8 @@ Examples
 
      > robodoo review+
 
+5. @robodoo rebase and merges the PR
+
 Feedback
 --------
 
