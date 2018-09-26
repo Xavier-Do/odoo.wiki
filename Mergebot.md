@@ -17,7 +17,10 @@ Odoo workflow
 5. Ask a review to one of the authorized reviewer 
 
 ### For a reviewer
-1. Review the pull request with "Approve" (or use the `review` command) if all of the above are correct
+
+1. Review the pull request (actually a mandatory step).
+2. If there are multiple reviews requested, you can use Github's "Approve", otherwise skip to next step.
+3. If all reviewers have approved, either use `review` or `delegate`, to start the merging process.
 
 Available Commands
 ------------------
