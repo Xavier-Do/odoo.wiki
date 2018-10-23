@@ -25,7 +25,7 @@ Odoo workflow
 Available Commands
 ------------------
 
-A command string is a line starting with the mergebot's name (**robodoo**) and followed by various commands.
+A command string is a line **starting** with the mergebot's name (**robodoo**, `@` prefix optional) and followed by various commands.
 
 * **retry**
 
