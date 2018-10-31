@@ -166,6 +166,7 @@ Meaning of labels
 - **Services**: PR or issue assigned to the services team (most of the other modules)
 - **web_editor**: PR or issue for the drag&drop website editor
 - **RFC**: Reserved label for Odoo asking feedback, usually for localization
+- **Packaging**: PR or issue regarding packaged distributions of Odoo (.deb, .rpm, .exe, ...)
 - **Security**: Reserved label for security announcements
 
 
