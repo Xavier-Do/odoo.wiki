@@ -1,6 +1,5 @@
 The version of wkhtmltopdf available in Debian/Ubuntu repositories does not support headers and footers (requires patched QT version), so it must be downloaded from the project's page.
 
-Moreover, as there is no official release of **0.12.1** for Debian Jessie in the [official downloads page](https://github.com/wkhtmltopdf/wkhtmltopdf/releases), we've built one [here](http://nightly.odoo.com/extra/). For Debian Stretch, please see the discussion [on issue #14127](https://github.com/odoo/odoo/issues/14127).
 
 # Version status
 
@@ -10,6 +9,7 @@ Moreover, as there is no official release of **0.12.1** for Debian Jessie in the
   Known problems:
   - Some rare crashes during layout of multi-page tables (workaround: play with margins and/or dpi settings: 96, 100, 110dpi). Appears to be fixed in 0.12.2, but this version has worse problems.
   - Known exponential memory usage and file descriptors usage when rendering documents with many pages (500+). Workaround: increase fd limit with `ulimit`, remove header/footers (internal layout). Experimental horrible  patch: [split the long table in smaller chunks and use `pyPdf` to merge the pages](https://github.com/odoo-dev/odoo/commits/8.0-report-pagination-sle).
+  - **Debian**: no official release of 0.12.1 for Debian. We've built one for Jessie [here](http://nightly.odoo.com/extra/)
 * ``0.12.2[.*]``: not recommended.  
   Known problems:
   - `--dpi` parameter [broken](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/2156), causes ugly/broken layout (using `zoom` could be a partial workaround but requires complex ratio computations on win32 due to default dpi)
@@ -20,5 +20,6 @@ Moreover, as there is no official release of **0.12.1** for Debian Jessie in the
 * ``0.12.4[.*]``: uncertain. Was [announced](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/2156#issuecomment-262456302) to include a fix for the ``--dpi`` bug (see 0.12.2) which [is better than the ``zoom`` workaround](https://github.com/odoo/odoo/pull/16385#issuecomment-297442859), but apparently doesn't work on Linux. Some [users report](https://www.odoo-community.org/groups/contributors-15/contributors-56096?mode=date&date_begin=&date_end=) that it requires an extra option ``--disable-smart-shrinking`` to work as well as 0.12.1.  
 [Broken on mac OS](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/3241) (fix coming in 0.12.5).
   - The [Odoo 11.0 Docker image](https://github.com/odoo/docker/blob/master/11.0/Dockerfile) is based on stretch and uses wkthmltopdf 0.12.4. Binary and libs are extracted in `/usr/local/{bin,lib}`.
-* ``0.12.5[.*]``: uncertain. `--dpi` parameter still does not seem to work under Linux. May require ``--disable-smart-shrinking`` to produce a result more similar to 0.12.1.
+* ``0.12.5[.*]``: uncertain. `--dpi` parameter still does not seem to work under Linux. May require ``--disable-smart-shrinking`` and ``--zoom 0.8`` to produce a result similar to 0.12.1.
+  - **Debian**: there is an [official build](https://github.com/wkhtmltopdf/wkhtmltopdf/releases) of **0.12.5.1** (see discussion [on issue #14127](https://github.com/odoo/odoo/issues/14127) for older builds).
 
