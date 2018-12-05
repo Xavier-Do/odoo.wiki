@@ -57,12 +57,25 @@ A command string is a line **starting** with the mergebot's name (**robodoo**, `
   lower-priority PRs are selected first and batched together, can be
   used by reviewers
 
-* **rebase-**
+When a PR contains more than one commit, a merge method has to be chosen.
+The following three commands are available to choose the merge method.
 
-  the default merge mode is to rebase and merge the PR into the
-  target, however for some situations this is not suitable and
-  a regular merge is necessary; this command toggles rebasing
-  mode off (and thus back to a regular merge)
+* **merge**
+
+  sets the merge method to 'merge'
+  creates a regular merge commit without rebasing
+  the PR title and body are used to create the commit message
+
+* **rebase-merge**
+
+  sets the merge method to 'rebase-merge'
+  rebase and the creates a merge commit
+  the PR title and body are used to create the commit message
+
+* **rebase-ff**
+
+  rebase and fast-forward the commits
+  same as when there is a single commit in the PR
 
 Examples
 --------
@@ -70,7 +83,7 @@ Examples
 ### Simple
 
 1. @alice creates a PR, write a good commit message and asks a review to @bob
-2. @bob approves the PR or writes a message
+2. @bob writes a message to approve the PR
    
    > robodoo review+
 3. @robodoo rebases and merges the PR
@@ -116,6 +129,47 @@ Examples
      > robodoo review+
 
 5. @robodoo rebases and merges the PR
+
+### Multiple commits with a regular merge
+
+1. @alice creates a PR containing multiple commits, writes a good PR title and body and asks a review to @bob
+2. @bob writes the following message to approve the PR
+
+    > robodoo r+
+3. @robodoo sends a feedback message on the github PR like this one:
+
+    > Because this PR has multiple commits, I need to know how to merge it:
+    >
+    > merge to merge directly, using the PR as merge commit message
+    > rebase-merge to rebase and merge, using the PR as merge commit message
+    > rebase-ff to rebase and fast-forward
+
+4. @alice sets the merge method to merge
+
+    > robodoo merge
+
+5. @robodoo creates a merge commit with the PR title and body as commit message
+
+### Multiple commits with a rebase and a merge commit
+
+1. @alice creates a PR containing multiple commits, writes a good PR title and body and asks a review to @bob
+2. @bob writes the following message to set the merge  method and approves the PR
+
+    > robodoo rebase-merge r+
+3. @robodoo rebases and creates a merge commit with the PR title and body as commit message
+
+### multiple commits with a rebase and fast-forward
+
+1. @alice creates a PR with multiple commits and good commit messages. She asks a review to @bob
+2. @alice wants the commits to be fast-forwarded, she sets the merge method
+
+    > robodoo rebase-ff
+
+3. @bob writes a message to set the merge method and approves the PR
+
+    > robodoo review+
+
+4. @robodoo rebases and fast-forwards the PR commits
 
 Feedback
 --------
