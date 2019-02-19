@@ -20,6 +20,10 @@ The version of wkhtmltopdf available in Debian/Ubuntu repositories does not supp
 * ``0.12.4[.*]``: uncertain. Was [announced](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/2156#issuecomment-262456302) to include a fix for the ``--dpi`` bug (see 0.12.2) which [is better than the ``zoom`` workaround](https://github.com/odoo/odoo/pull/16385#issuecomment-297442859), but apparently doesn't work on Linux. Some [users report](https://www.odoo-community.org/groups/contributors-15/contributors-56096?mode=date&date_begin=&date_end=) have tried to use option ``--disable-smart-shrinking`` but it still does not give the exact same result as 0.12.1.  
 [Broken on mac OS](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/3241) (fix coming in 0.12.5).
   - The [Odoo 11.0 Docker image](https://github.com/odoo/docker/blob/master/11.0/Dockerfile) is based on stretch and uses wkthmltopdf 0.12.4. Binary and libs are extracted in `/usr/local/{bin,lib}`.
-* **``0.12.5[.*]``**: **recommended for Odoo 10 and later**. `--dpi` parameter behaves differently than with 0.12.1. It is however possible to obtain the exact same rendering than with 0.12.1, at the same DPI level, by adding ``--zoom 96/DPI``. For example for the default 90 DPI, add `--zoom 1.0666`. This [workaround is now enabled by default in Odoo 10 and later](https://github.com/odoo/odoo/pull/28864). The ``--disable-smart-shrinking`` option should **not** be used.
+* **``0.12.5[.*]``**: **recommended for Odoo 10 and later**.
+  - `--dpi` parameter behaves differently than with 0.12.1. It is however possible to obtain the exact same rendering than with 0.12.1, at the same DPI level, by adding ``--zoom 96/DPI``. For example for the default 90 DPI, add `--zoom 1.0666`.  
+    This [workaround is now enabled by default in Odoo 10 and later](https://github.com/odoo/odoo/pull/28864)
+  - The ``--disable-smart-shrinking`` option is not necessary and should **not** be used.
+  - Known issue: `opacity` CSS directive seems [broken](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/4232), can be emulated with RGBA value
   - **Debian**: there is an [official build](https://github.com/wkhtmltopdf/wkhtmltopdf/releases) of **0.12.5.1** (see discussion [on issue #14127](https://github.com/odoo/odoo/issues/14127) for older builds).
 
