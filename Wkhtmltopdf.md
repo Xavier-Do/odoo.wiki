@@ -24,6 +24,6 @@ The version of wkhtmltopdf available in Debian/Ubuntu repositories does not supp
   - `--dpi` parameter behaves differently than with 0.12.1. It is however possible to obtain the exact same rendering than with 0.12.1, at the same DPI level, by adding ``--zoom 96/DPI``. For example for the default 90 DPI, add `--zoom 1.0666`.  
     This [workaround is now enabled by default in Odoo 10 and later](https://github.com/odoo/odoo/pull/28864)
   - The ``--disable-smart-shrinking`` option is not necessary and should **not** be used.
-  - Known issue: `opacity` CSS directive seems [broken](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/4232), can be emulated with RGBA value
-  - **Debian**: there is an [official build](https://github.com/wkhtmltopdf/wkhtmltopdf/releases) of **0.12.5.1** (see discussion [on issue #14127](https://github.com/odoo/odoo/issues/14127) for older builds).
-
+  - **Debian**: there is an [official build](https://github.com/wkhtmltopdf/wkhtmltopdf/releases) of **0.12.5.1** (see discussion [on issue #14127](https://github.com/odoo/odoo/issues/14127) for older builds).  
+  - Known problems:
+    - `opacity` CSS directive seems [broken](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/4232), can be emulated with RGBA value
