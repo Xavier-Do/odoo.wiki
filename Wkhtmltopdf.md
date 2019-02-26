@@ -17,7 +17,7 @@ The version of wkhtmltopdf available in Debian/Ubuntu repositories does not supp
 * ``0.12.3``: not recommended.
   Known problems:
   - `--dpi` parameter still [broken](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/2156), see 0.12.2
-* ``0.12.4``: uncertain. Was [announced](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/2156#issuecomment-262456302) to include a fix for the ``--dpi`` bug (see 0.12.2) which [is better than the ``zoom`` workaround](https://github.com/odoo/odoo/pull/16385#issuecomment-297442859), but apparently doesn't work on Linux. Some [users report](https://www.odoo-community.org/groups/contributors-15/contributors-56096?mode=date&date_begin=&date_end=) have tried to use option ``--disable-smart-shrinking`` but it still does not give the exact same result as 0.12.1.  
+* ``0.12.4``: not recommended. Was [announced](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/2156#issuecomment-262456302) to include a fix for the ``--dpi`` bug (see 0.12.2) which [is better than the ``zoom`` workaround](https://github.com/odoo/odoo/pull/16385#issuecomment-297442859), but apparently doesn't work on Linux. Some [users report](https://www.odoo-community.org/groups/contributors-15/contributors-56096?mode=date&date_begin=&date_end=) have tried to use option ``--disable-smart-shrinking`` but it still does not give the exact same result as 0.12.1.  
 [Broken on mac OS](https://github.com/wkhtmltopdf/wkhtmltopdf/issues/3241) (fix coming in 0.12.5).
 
 * **``0.12.5-1``**: **recommended for Odoo 10 and later**.
