@@ -2,7 +2,7 @@
 
 * [[Contributing]]
 * [Translating](https://github.com/odoo/odoo/wiki/Translations)
-* [Technical Documentation](https://www.odoo.com/documentation/11.0/)
+* [Technical Documentation](https://www.odoo.com/documentation/12.0/)
 * [[Mergebot]]
 
 **Useful pull request filters**
