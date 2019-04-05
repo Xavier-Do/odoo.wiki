@@ -39,12 +39,13 @@ This internal page contains guidelines for outside contributors helping with the
 | @fgi-odoo            | Usability, On-boarding                  |
 | @csn-odoo            | **Accounting**, Yodlee/Plaid integration    |
 | @rim-odoo            | Shipping integration (DHL, Fedex, ...)  |
-| @pimodoo             | IAP, Point of Sale                      |
+| @pimodoo             | IAP                                     |
 | @dmo-odoo            | Odoo Apps, Website forms, IAP           |
 | @rar-odoo            | Odoo Apps, IAP                          |
 | @odony               | **Security**, Authentication, Access Rights, Server binary, command-line parameters |
 | @d-fence             | Install packages, Docker images         |
 | @amigrave @rim-odoo @icallhimtest @beledouxdenis | Odoo.sh |
+| @switch87            | Point of Sales                          |
 | ...                  | ... Feel free to amend...               |
 
 
