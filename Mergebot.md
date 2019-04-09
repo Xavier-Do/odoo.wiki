@@ -116,7 +116,7 @@ Examples
 
 1. @alice (community member) creates a PR and asks a review to @bob
 2. @bob (reviewer) wants to slightly clean up the PR to apply code/commit [guidelines](https://www.odoo.com/documentation/11.0/reference/guidelines.html)
-3. As @alice, by default, [allows commits](https://blog.github.com/2016-09-07-improving-collaboration-with-forks/) in her branch when creating a PR, @bob can add the remote, fetch and checkout the branch (or, if he is lazy, use [an alias](https://github.com/mart-e/odoo-scripts/blob/b2a6e36808fd3b9f1ab3d73ad8635056cdbf5242/git/config#L29-L69) to set in his `~/.gitconfig` to do the same)
+3. As @alice, by default, [allows commits](https://blog.github.com/2016-09-07-improving-collaboration-with-forks/) in her branch when creating a PR, @bob can add the remote, fetch and checkout the branch (or, if he is lazy, use [an alias](https://github.com/mart-e/odoo-scripts/blob/039ce2358cb60387dfd00e302721f7c6edcbbe7d/git/config#L29-L72) to set in his `~/.gitconfig` to do the same)
 
     > ```
     > $ git get-br alice:11.0-awesome-fix
