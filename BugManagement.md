@@ -45,7 +45,8 @@ This internal page contains guidelines for outside contributors helping with the
 | @odony               | **Security**, Authentication, Access Rights, Server binary, command-line parameters |
 | @d-fence             | Install packages, Docker images         |
 | @amigrave @rim-odoo @icallhimtest @beledouxdenis | Odoo.sh |
-| @switch87            | Point of Sales                          |
+| @switch87            | **Point of Sales**, IoT                 |
+| @qle-odoo            | **IoT**                                 |
 | ...                  | ... Feel free to amend...               |
 
 
