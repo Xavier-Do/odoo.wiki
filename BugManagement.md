@@ -35,7 +35,6 @@ This internal page contains guidelines for outside contributors helping with the
 | @adr-odoo            | **Mobile App**                              |
 | @qsm-odoo            | LESS/CSS themes, **Web Editor**             |
 | @KangOl              | Migrations, OAuth                       |
-| @nim-odoo            | Sales, Timesheets, Purchase             |
 | @fgi-odoo            | Usability, On-boarding                  |
 | @csn-odoo            | **Accounting**, Yodlee/Plaid integration    |
 | @rim-odoo            | Shipping integration (DHL, Fedex, ...)  |
