@@ -26,9 +26,9 @@ This internal page contains guidelines for outside contributors helping with the
 | @ged-odoo            | Discuss, Web client / JS **[Framework](https://github.com/odoo/odoo/labels/Framework)**, Studio             |
 | @aab-odoo            | Discuss, Web client, IM/Livechat, Studio  |
 | @mge-odoo            | Web client, Studio                      |
-| @tde-banana-odoo     | CRM, Mail, **Services**                     |
+| @tde-banana-odoo     | CRM, Mail, Marketing                     |
 | @jem-odoo            | Timesheets, **Services**                    |
-| @tivisse             | **Services**                                |
+| @tivisse             | **HR**                                |
 | @jke-be              | **website** _(sale\|forum\|blog\|...), Payment Acquirers   |
 | @mart-e              | **Internationalization**, Access Rights, Documentation, Gamification |
 | @sle-odoo            | **Logistics**, MRP, Reports                 |
@@ -47,6 +47,7 @@ This internal page contains guidelines for outside contributors helping with the
 | @amigrave @rim-odoo @icallhimtest @beledouxdenis | Odoo.sh |
 | @switch87            | **Point of Sales**, IoT                 |
 | @qle-odoo            | **IoT**                                 |
+| @dbo-odoo            | **Sales**                               |
 | ...                  | ... Feel free to amend...               |
 
 
