@@ -46,7 +46,7 @@ This internal page contains guidelines for outside contributors helping with the
 | @amigrave @rim-odoo @icallhimtest @beledouxdenis | Odoo.sh |
 | @switch87            | **[Point of Sale](https://github.com/odoo/odoo/labels/Point%20of%20Sale)**, IoT                 |
 | @qle-odoo            | **IoT**                                 |
-| @dbo-odoo            | **Sales**                               |
+| @dbo-odoo            | **Sales** (subscription, rental, ...), sign |
 | ...                  | ... Feel free to amend...               |
 
 
