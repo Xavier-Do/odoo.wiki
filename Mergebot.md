@@ -195,7 +195,7 @@ The forward ports are automatically created by the bot @fw-odoo.
 
 #### Commands
 
-* **up to <version>**
+* **up to `<version>`**
 
   By default all the supported upper versions are used. Maximum target version can be specified.
 
