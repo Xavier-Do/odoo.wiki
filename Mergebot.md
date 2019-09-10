@@ -185,3 +185,24 @@ To avoid comments spam, Robodoo updates the PR's tag in response to the events i
 * when robodoo could not merge the PR, or some statuses failed after merging, all tags are removed except "seen 🙂" and the PR is tagged as "error 🙅"
 
 Updating a PR (pushing or push-forcing) will revert the "CI" and "r+" tags, and any tag depending on them.
+
+Forward porting
+---------------
+
+A branch should target the [lowest version](https://github.com/odoo/odoo/wiki/Contributing#against-which-version-should-i-submit-a-patch) where the bug is reproducible and then be forward ported to upper versions.
+
+By default all the supported upper versions are used. Maximum target can be specified
+
+  > @fw-odoo up to 12.0
+
+Incremental PR will be created for each version if possible. Example:
+
+1. Create a branch in v11, create a PR.
+2. Follow the usual review process with @robodoo
+3. As soon as the PR is merged, the @fw-bot will create a PR in version N + 1, in this case v11.3
+4. If the v11.3 runbot is green, a PR is created in v12.0.
+5. If the v12 runbot is green, a PR is created in v12.3.
+6. If the v12.3 runbot is green, a PR is created in v12.5.
+7. If the v12.5 runbot is green, a PR is created in master.
+8. When the master runbot is green, you can proceed on the PR for master: "@fw-bot r+"
+9. Every forward port PR, from v11.3 to master will be merged
