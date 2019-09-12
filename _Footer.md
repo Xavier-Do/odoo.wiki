@@ -8,4 +8,4 @@
 
 **Run Operations**: [Projects](https://www.odoo.com/page/project-management) | [Billing](https://www.odoo.com/page/billing) | [Accounting](https://www.odoo.com/page/accounting) | [Inventory](https://www.odoo.com/page/warehouse) | [Manufacturing](https://www.odoo.com/page/manufacturing) | [Procurements](https://www.odoo.com/page/purchase)
 
-**Delight Employees**: [Employees](https://www.odoo.com/page/employees) | [Enterprise Social Network](https://www.odoo.com/page/enterprise-social-network) | [Recruit](https://www.odoo.com/page/recruitment) | [Expenses](https://www.odoo.com/page/expenses) | [Appraisals](https://www.odoo.com/page/appraisal) | [Fleet](https://www.odoo.com/page/fleet)
+**Delight Employees**: [Employees](https://www.odoo.com/page/employees) | [Recruit](https://www.odoo.com/page/recruitment) | [Expenses](https://www.odoo.com/page/expenses) | [Appraisals](https://www.odoo.com/page/appraisal) | [Fleet](https://www.odoo.com/page/fleet)
