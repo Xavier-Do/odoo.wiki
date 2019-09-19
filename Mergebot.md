@@ -197,7 +197,11 @@ The forward ports are automatically created by the bot @fw-odoo.
 
 * **up to `<version>`**
 
-  By default all the supported upper versions are used. Maximum target version can be specified.
+  To use on the original PR before it is merged.
+
+  Allows setting a forward port limit (e.g. `up to 12.0`), by default a pull request is forward-ported to all still-supported later versions.
+
+  Forward-port can be disabled by providing the original PR's target as limit e.g. if the PR was created targeting 10.0, specifying `up to 10.0` will not do any forward-porting.
 
 * **r+**
 
