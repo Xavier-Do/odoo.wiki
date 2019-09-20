@@ -203,6 +203,10 @@ The forward ports are automatically created by the bot @fw-odoo.
 
   Forward-port can be disabled by providing the original PR's target as limit e.g. if the PR was created targeting 10.0, specifying `up to 10.0` will not do any forward-porting.
 
+* **ignore**
+
+  To use on the original PR before it is merged. Allows disabling forward-port of this PR (similar to specifying *up to `<pr target>`*)
+
 * **r+**
 
   To be done on the last PR that has to be merged.
