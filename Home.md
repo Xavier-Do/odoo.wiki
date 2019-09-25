@@ -11,7 +11,7 @@
 - [External pull requests](https://github.com/odoo/odoo/pulls?q=is%3Apr+-label%3ARD+-label%3AOE+is%3Aopen+sort%3Aupdated-desc)
     - [to process](https://github.com/odoo/odoo/pulls?q=is%3Apr+no%3Alabel+is%3Aopen+sort%3Aupdated-desc+no%3Aassignee)
     - [blocked](https://github.com/odoo/odoo/pulls?q=is%3Apr+-label%3ARD+-label%3AOE+label%3Ablocked+is%3Aopen+sort%3Aupdated-desc)
-- [Odoo Enterprise pull request](https://github.com/odoo/odoo/pulls?q=is%3Apr+label%3AOE+is%3Aopen+)
+- [Odoo support pull request](https://github.com/odoo/odoo/pulls?q=is%3Apr+label%3AOE+is%3Aopen+)
 - [Odoo Internal RD pull requests](https://github.com/odoo/odoo/pulls?q=is%3Apr+label%3ARD+is%3Aopen+) 
 
 **Useful issue filters**
