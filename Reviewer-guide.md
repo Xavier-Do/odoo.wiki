@@ -39,7 +39,7 @@ As an Odoo employee, how to review external (and internal) pull requests:
 
 ## Fetching the code
 
-The code is probably on a new remote, to test it you have to add the remote and branch.
+The code is probably on a new remote, to test it (and potentially adapt it) you have to add the remote and branch.
 
 ![github](https://user-images.githubusercontent.com/564822/65599803-ef0dda00-df9e-11e9-8a19-d38b4c2f8dee.png)
 
