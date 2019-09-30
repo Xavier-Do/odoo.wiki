@@ -37,6 +37,13 @@ As an Odoo employee, how to review external (and internal) pull requests:
 - The verification is based on the last **commit email address**
 - Add `.patch` at the end of the URL to find it easily
 
+### Translations?
+
+- See [translation guidelines](https://github.com/odoo/odoo/wiki/Translations)
+- No change in .po files (to be done on Transifex)
+- Changes in .pot if adding or removing terms in stable
+- No change or existing terms in stable (see above)
+
 ## Fetching the code
 
 The code is probably on a new remote, to test it (and adapt it if needed) you have to add the remote and branch.
