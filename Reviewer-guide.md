@@ -25,7 +25,7 @@ As an Odoo employee, how to review external (and internal) pull requests:
 - The older the version is, the stricter you must be
   - The older a version is, the bigger is the risk of [somebody](https://xkcd.com/1172/) relying on a weird behaviour
 
-### Commit message
+### Commit message?
 
 - See [Commit Message Guidelines](https://www.odoo.com/documentation/12.0/reference/guidelines.html#commit-message-structure)
 - In 90% of the time, the commit message does not respect the guidelines, don't be lazy, change it!
@@ -39,16 +39,16 @@ As an Odoo employee, how to review external (and internal) pull requests:
 
 ## Fetching the code
 
-The code is probably on a new remote, to test it (and potentially adapt it) you have to add the remote and branch.
+The code is probably on a new remote, to test it (and adapt it if needed) you have to add the remote and branch.
 
 ![github](https://user-images.githubusercontent.com/564822/65599803-ef0dda00-df9e-11e9-8a19-d38b4c2f8dee.png)
 
 - To help you, add the [get-br alias](https://github.com/mart-e/odoo-scripts/blob/master/git/config#L29) to your `~/.gitconfig`
 - `$ git get-br remote-name:branch-name`
 - `$ git commit --amend`  modify the commit message
-- `$ git rebase odoo/12.0`  rebase branch
+- `$ git rebase odoo/12.0`  rebase branch (and squash?)
 - `$ git push -f`  push force (or consider [`--force-with-lease`](https://blog.developer.atlassian.com/force-with-lease/)) on **target** branch
-  - in most cases you have the right to do it (allowed by default)
+  - in most cases you have the rights to do it (allowed by default)
   - if not you have to create a branch on `odoo-dev` with the amended code, create pr,...
   - if he is next to you, you can ask him to update himself
 - `@robodoo r+`
