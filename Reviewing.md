@@ -8,7 +8,7 @@ As an Odoo employee, how to review external (and internal) pull requests:
   - [odoo/odoo](https://github.com/odoo/odoo/pulls?q=is%3Apr+is%3Aopen+-label%3ARD++-label%3AOE+sort%3Aupdated-desc)
   - [odoo/enterprise](https://github.com/odoo/enterprise/pulls?q=is%3Apr+is%3Aopen+-label%3ARD+-label%3AOE+sort%3Aupdated-desc)
 
-## Targeting a stable version?
+## Targeting stable?
 - See [Stability Guidelines](https://github.com/odoo/odoo/wiki/Contributing#what-does-stable-mean)
 - Not breaking anything is not enough, a patch **must fix a bug**
 - Some customisations or modules (officials or not) may rely on a behaviour, changing it will break these modules
