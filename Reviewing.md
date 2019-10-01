@@ -27,22 +27,22 @@ As an Odoo employee, how to review external (and internal) pull requests:
 
 - New features and change of behaviour are accepted
 - No need to worry about translations (no changes in `.po` or `.pot` files)
+- Use the [Security Checklist](https://www.odoo.com/r/pr-seclist)
 
-
-### Commit message?
+## Commit message?
 
 - See [Commit Message Guidelines](https://www.odoo.com/documentation/12.0/reference/guidelines.html#commit-message-structure)
 - In 90% of the time, the commit message does not respect the guidelines, don't be lazy, change it!
 - Explain the **why**, not **what**
 
-### CLA failing?
+## CLA failing?
 
 - See [sign the CLA](https://www.odoo.com/sign-cla)
 - The verification is based on the last **commit email address**
   - Add `.patch` at the end of the URL to find it easily
 - The verification is based on the **source** branch, not target, make sure it is rebased
 
-### Translations?
+## Translations?
 
 - See [translation guidelines](https://github.com/odoo/odoo/wiki/Translations)
 - No change in .po files (to be done on Transifex)
