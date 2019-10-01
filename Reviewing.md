@@ -17,9 +17,9 @@ As an Odoo employee, how to review external (and internal) pull requests:
   - No new SQL constraint
   - No change of `_order`
   - No change of signature on public methods
-  - No change of translatable content
   - No hook method (helping to modify standard behaviour)
   - No code cleaning or cosmetic changes
+  - No change of translatable content (labels, templates, messages,...)
 - The older the version is, the stricter you must be
   - The older a version is, the bigger is the risk of [somebody](https://xkcd.com/1172/) relying on a weird behaviour
 
@@ -45,9 +45,11 @@ As an Odoo employee, how to review external (and internal) pull requests:
 ## Translations?
 
 - See [translation guidelines](https://github.com/odoo/odoo/wiki/Translations)
-- No change in .po files (to be done on Transifex)
-- Changes in .pot if adding or removing terms in stable
-- No change or existing terms in stable (see above)
+- Never change `.po` files
+  - to be done on Transifex
+  - a few exceptions are allowed like localisations or branches/languages not on Transifex
+- Adapt the `.pot` if adding or removing terms (in stable)
+- Modifying existing term will make it untranslated for many people
 
 ## Fetching the code
 
