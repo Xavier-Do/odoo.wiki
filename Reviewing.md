@@ -35,7 +35,8 @@ As an Odoo employee, how to review external (and internal) pull requests:
 
 - See [sign the CLA](https://www.odoo.com/sign-cla)
 - The verification is based on the last **commit email address**
-- Add `.patch` at the end of the URL to find it easily
+  - Add `.patch` at the end of the URL to find it easily
+- The verification is based on the **source** branch, not target, make sure it is rebased
 
 ### Translations?
 
