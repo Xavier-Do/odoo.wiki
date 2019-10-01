@@ -8,11 +8,9 @@ As an Odoo employee, how to review external (and internal) pull requests:
   - [odoo/odoo](https://github.com/odoo/odoo/pulls?q=is%3Apr+is%3Aopen+-label%3ARD++-label%3AOE+sort%3Aupdated-desc)
   - [odoo/enterprise](https://github.com/odoo/enterprise/pulls?q=is%3Apr+is%3Aopen+-label%3ARD+-label%3AOE+sort%3Aupdated-desc)
 
-## Reviewer Checklist
-
-### Does it target a stable version?
-- [Stability guidelines](https://github.com/odoo/odoo/wiki/Contributing#what-does-stable-mean)
-- If in stable, not breaking anything is not enough, a patch **must fix a bug**
+## Targeting a stable version?
+- See [Stability Guidelines](https://github.com/odoo/odoo/wiki/Contributing#what-does-stable-mean)
+- Not breaking anything is not enough, a patch **must fix a bug**
 - Some customisations or modules (officials or not) may rely on a behaviour, changing it will break these modules
   - No new feature
   - No change of field definition
@@ -24,6 +22,12 @@ As an Odoo employee, how to review external (and internal) pull requests:
   - No code cleaning or cosmetic changes
 - The older the version is, the stricter you must be
   - The older a version is, the bigger is the risk of [somebody](https://xkcd.com/1172/) relying on a weird behaviour
+
+## Targeting master?
+
+- New features and change of behaviour are accepted
+- No need to worry about translations (no changes in `.po` or `.pot` files)
+
 
 ### Commit message?
 
