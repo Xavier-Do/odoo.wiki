@@ -5,8 +5,8 @@ As an Odoo employee, how to review external (and internal) pull requests:
 ## What to Review
 
 - List of PR from the community:
-  - [odoo/odoo](https://github.com/odoo/odoo/pulls?q=is%3Apr+is%3Aopen+-label%3ARD+-label%3Ablocked+-label%3AOE+sort%3Aupdated-desc)
-  - [odoo/enterprise](https://github.com/odoo/enterprise/pulls?q=is%3Apr+is%3Aopen+-label%3ARD+-label%3Ablocked+-label%3AOE+sort%3Aupdated-desc)
+  - [odoo/odoo](https://github.com/odoo/odoo/pulls?q=is%3Apr+is%3Aopen+-label%3ARD++-label%3AOE+sort%3Aupdated-desc)
+  - [odoo/enterprise](https://github.com/odoo/enterprise/pulls?q=is%3Apr+is%3Aopen+-label%3ARD+-label%3AOE+sort%3Aupdated-desc)
 
 ## Reviewer Checklist
 
