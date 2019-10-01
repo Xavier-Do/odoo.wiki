@@ -1,5 +1,3 @@
-**_Work in Progress!_**
-
 As an Odoo employee, how to review external (and internal) pull requests:
 
 ## What to Review
