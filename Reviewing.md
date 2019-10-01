@@ -62,7 +62,6 @@ The code is probably on a new remote, to test it (and adapt it if needed) you ha
 - `$ git push -f`  push force (or consider [`--force-with-lease`](https://blog.developer.atlassian.com/force-with-lease/)) on **target** branch
   - in most cases you have the rights to do it ([allowed by default](https://help.github.com/en/articles/allowing-changes-to-a-pull-request-branch-created-from-a-fork))
   - if not you have to create a branch on `odoo-dev` with the amended code, create pr,...
-  - if he is next to you, you can ask him to update himself
 - `@robodoo r+`
 - Remove the added remote and branch
     - `$ git branch -D branch-name`
