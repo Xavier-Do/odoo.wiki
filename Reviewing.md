@@ -77,3 +77,8 @@ Last but not least, **be nice** to people!
 Somebody took the time to create a contribution to Odoo. They may not be professional developers nor they know our specific guidelines. They may not know all the corner cases or how to use git properly.
 
 Most of the time the contributions will not be good enough on the first try or may even be rejected. Explain why you can not accept a patch.
+
+## See also
+
+- [Contributing Guidelines](https://github.com/odoo/odoo/wiki/Contributing)
+- Google's guide on [How to do a code review](https://google.github.io/eng-practices/review/reviewer/)
