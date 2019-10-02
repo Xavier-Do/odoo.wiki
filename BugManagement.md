@@ -22,7 +22,7 @@ This internal page contains guidelines for outside contributors helping with the
 | @xmo-odoo            | CSV import, **Documentation**, Python 3 (**P3**) |
 | @qdp-odoo            | **Accounting**, Accounting reports          |
 | @lap-odoo            | **Accounting**, **Localizations** ([RFC](https://github.com/odoo/odoo/labels/RFC)), **Logistics**   |
-| @jco-odoo            | **Logistics**, MRP                      |
+| @jco-odoo            | **Localizations**                      |
 | @ged-odoo            | Discuss, Web client / JS **[Framework](https://github.com/odoo/odoo/labels/Framework)**, Studio             |
 | @aab-odoo            | Discuss, Web client, IM/Livechat, Studio  |
 | @mge-odoo            | Web client, Studio                      |
