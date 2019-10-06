@@ -25,7 +25,6 @@ This internal page contains guidelines for outside contributors helping with the
 | @jco-odoo            | **Localizations**                      |
 | @ged-odoo            | Discuss, Web client / JS **[Framework](https://github.com/odoo/odoo/labels/Framework)**, Studio             |
 | @aab-odoo            | Discuss, Web client, IM/Livechat, Studio  |
-| @mge-odoo            | Web client, Studio                      |
 | @tde-banana-odoo     | CRM, Mail, Marketing                     |
 | @jem-odoo            | Timesheets, **Services**                    |
 | @tivisse             | **HR**                                |
