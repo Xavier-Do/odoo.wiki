@@ -74,15 +74,15 @@ Making Pull Requests
 Against which version should I submit a patch?
 ----------------------------------------------
 
-|What                              |9.0|10.0|11.0|12.0|master|
-|----------------------------------|---|---|----|----|------|
-|Bug fix                           |❌  |✓  |✓   |✓   |❌     |
-|Localizations                     |❌  |✓  |✓   |✓   |✓     |
-|Unstable change/Feature Request   |❌  |❌  |❌   |❌   |✓     |
+|What                              |10.0|11.0|12.0|13.0|master|
+|----------------------------------|----|---|----|----|------|
+|Bug fix                           |❌   |✓  |✓   |✓   |❌     |
+|Localizations                     |❌   |✓  |✓   |✓   |✓     |
+|Unstable change/Feature Request   |❌   |❌  |❌   |❌   |✓     |
 
 
 **Important:** **Please do NOT create pull requests with the same patch on multiple target branches.**
-Fixes made in LTS versions (currently 10.0, 11.0, 12.0) will be forward ported to later versions periodically. 
+Fixes made in LTS versions (currently 11.0, 12.0, 13.0) will be forward ported to later versions periodically. 
 
 Here is how you see/change the target branch for your PR:
 ![Submitting against the right version](https://raw.githubusercontent.com/odoo/odoo/master/doc/_static/pull-request-version.png)
@@ -145,7 +145,7 @@ What is this Odoo-dev repository? Should I use it?
 
 The `odoo-dev/odoo` repository is an internal repository used by the R&D of Odoo to keep the main repository clean. If you are coming from Launchpad, this is the equivalent of the `~openerp-dev` repository.
 
-When forking Odoo to submit a patch, always use the `github.com/odoo/odoo` repository. Be also careful of the version you are branching as it will determine the history once the pull request will be realized (e.g.: `git checkout -b 11.0-my-branch odoo/11.0`).
+When forking Odoo to submit a patch, always use the `github.com/odoo/odoo` repository. Be also careful of the version you are branching as it will determine the history once the pull request will be realized (e.g.: `git checkout -b 13.0-my-branch odoo/13.0`).
 
 
 Meaning of labels
@@ -154,21 +154,29 @@ Meaning of labels
 - **blocked**: a fix or information from the author of the request is required before merging
 - **confirmed**: issue was validated by qualification team
 - **need review**: a second level of review is required
-- **wishlist**: new feature, to discuss whether it will be integrated
-- **RD**: Internal pull request, work in progress (by Odoo R&D team)
-- **OE**: pull request created to solve an Odoo enterprise ticket
-- **Framework**: PR or issue assigned to the framework team (ORM and web client)
-- **Accounting**: PR or issue assigned to the accounting team (account_, l10n_)
-- **Logistic**: PR or issue assigned to the logistic team (warehouse management, MRP, PoS, procurment..)
+- **Wishlist**: new feature, to discuss whether it will be integrated
+- **Framework**: PR or issue assigned to the javascript framework team (web client)
+- **ORM**: PR or issue assigned to the python framework team (ORM)
+- **Accounting**: PR or issue assigned to the accounting team
+- **Logistics**: PR or issue assigned to the logistic team (warehouse management, MRP, PoS, procurment..)
 - **Website**: PR or issue assigned to the website team (all website_* modules)
 - **Internationalization**: PR or issue about translating Odoo correctly
 - **Localization**: PR or issue about adapting Odoo to local rules (mainly the chart of accounts)
-- **Services**: PR or issue assigned to the services team (most of the other modules)
+- **Services**: PR or issue assigned to the services team (project, timesheet, planning, ...)
+- **Marketing**: PR or issue assigned to the marketing team (mass_mailing, elearning, crm, ...)
+- **Sales**: PR or issue related to the Sales team (sale, subscription, payment, sign)
+- **Human Resources**: PR or issue related to the HR team (hr_*, lunch, ...)
 - **web_editor**: PR or issue for the drag&drop website editor
 - **RFC**: Reserved label for Odoo asking feedback, usually for localization
 - **Packaging**: PR or issue regarding packaged distributions of Odoo (.deb, .rpm, .exe, ...)
 - **Security**: Reserved label for security announcements
 
+##### Special labels (bots)
+
+- **RD**: Internal pull request, by Odoo R&D team.
+- **OE**: PR created to solve an Odoo enterprise ticket
+- **CI**: PR passed the runbot tests
+- **r+**: PR positively reviewed by an acknoweledged Odoo employee, will be merged soon if build is green
 
 Credits
 -------
