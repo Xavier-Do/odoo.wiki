@@ -220,7 +220,7 @@ The forward ports are automatically created by the bot @fw-odoo.
 
     > @robodoo r+
     >
-    > @fw-odoo up to saas-12.3
+    > @fw-bot up to saas-12.3
 
 3. As soon as the PR is merged, the @fw-bot will create a PR in version N + 1, in this case v11.3
 4. If the v11.3 runbot is green, a PR is created in v12.0.
