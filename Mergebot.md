@@ -191,7 +191,7 @@ Forward-port
 
 A branch should target the [lowest version](https://github.com/odoo/odoo/wiki/Contributing#against-which-version-should-i-submit-a-patch) where the bug is reproducible and then be forward ported to upper versions.
 
-The forward ports are automatically created by the bot @fw-odoo.
+The forward ports are automatically created by the bot @fw-odoo once your PR is merged. The following commands need to be specified _before_ the merge, otherwise the SimonisBot will not take them into account.
 
 #### Commands
 
@@ -227,3 +227,13 @@ The forward ports are automatically created by the bot @fw-odoo.
 5. If the v12 runbot is green, a PR is created in v12.3 (the specified limit).
 8. When the v12.3 runbot is green, you can proceed on the PR for v12.3: "@fw-bot r+"
 9. Every forward port PR, from v11.3 to v12.3 will be merged
+
+### Interrupted chain
+If your forward-port chain blocks at some point (typically because the rebase has conflict), the chain will be interrupted. In that case, solve the conflict and force-push on the branch where it happened - then, ping our dearest @robodoo r+ to merge it. The forward-port chain will then restart _from that PR_.
+
+#### Example:
+1. Create a branch in v11, create a PR and r+ it
+3. As soon as the PR is merged, the @fw-bot will create a PR in version N + 1, in this case v11.3
+4. If the v11.3 runbot is green, a PR is created in v12.0.
+4. If the v12.0 PR fails because of a merge conflict, solve the conflict manually and ask @robodoo to merge it when ready. You will also need to @fw-bot r+ the 11.3 PR (so all PRs of the chain up to 11.3 are merged)
+5. The @fw-bot will create a PR in version 12.3 based on the 12.0 port (in essence, it's the 12.0 PR that is now being forward-ported, the 11.0 PR is closed).
