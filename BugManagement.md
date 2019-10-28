@@ -26,7 +26,7 @@ This internal page contains guidelines for outside contributors helping with the
 | @aab-odoo            | Web client, IM/Livechat, Studio             |
 | @aku-odoo            | Discuss                                     |
 | @tde-banana-odoo     | Marketing (CRM, Mail, mass_mailing, e-learning)|
-| @jem-odoo            | **Services** (project, timesheet, planning) |
+| @tivisse             | **Services** (project, timesheet, planning) |
 | @tivisse             | **HR** (hr_*, lunch, ...)                   |
 | @jke-be              | **website** _(sale\|forum\|blog\|...)       |
 | @mart-e              | **Internationalization**, Access Rights, Documentation, Gamification |
