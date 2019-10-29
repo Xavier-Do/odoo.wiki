@@ -24,7 +24,7 @@ is:
     "rules": {
         "array-bracket-spacing": ["warn", "never"],
         "brace-style": "warn",
-        "camelcase": ["warn"],
+        "camelcase": ["warn", {"properties": "never"}],
         "comma-dangle": ["off"],
         "comma-spacing": ["warn", {"before": false, "after": true}],
         "curly": ["warn"],
