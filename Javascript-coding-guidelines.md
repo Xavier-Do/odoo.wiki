@@ -38,6 +38,7 @@ is:
         "no-empty": ["warn"],
         "no-multi-spaces": ["warn"],
         "no-redeclare": ["warn"],
+        "no-unused-expressions": ["warn"],
         "no-unused-vars": ["warn", {"args": "none"}],
         "no-use-before-define": ["warn", "nofunc"],
         "object-curly-spacing": ["warn", "never"],
