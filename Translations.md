@@ -102,6 +102,28 @@ Is it possible to modify master terms in Odoo?
 We prefer not to do it for stable Odoo versions at all. Changing the master terms (even a simple typo) would discard every existing translation for this term.
 It is okay to [make a Pull Request](https://github.com/odoo/odoo/wiki/Contributing#making-pull-requests) on GitHub for changing master terms in the development version (`master`), however.
 
+Adding new terms when suggesting fixes in stable versions
+---------------------------------------------------------
+As part of a fix, it is sometimes necessary to introduce new error messages or terms that will appear in the UI of Odoo (e.g. automatic emails, etc.).
+
+For such cases, the internationalization files should be manually updated to include the new terms. This should be ideally done manually to avoid a large diff in the master terms file of the module(s) in question.
+
+For example, if you modify the `sale` module through a bugfix that raises a new error message:
+```python
+# some code
+if order.state == 'draft':
+    raise UserError(_('Sorry, this is not allowed for draft orders.'))
+```
+then that same bugfix pull request should include the following modification in the `sale/i18n/sale.pot` terms file:
+```pot
+#. module: sale
+#: code:addons/sale/models/sale.py:456
+#, python-format
+msgid "Sorry, this is not allowed for draft orders."
+msgstr ""
+```
+Note that source terms are sorted alphabetically in the `.pot` file and should remain so to avoid duplicates. Make sure to include your term at the correct place.
+
 How to translate my chart of account into multiple languages?
 -------------------------------------------------------------
 A localization module (named `l10n_*`) contains the list of accounts, journals, taxes in a defined country. Most terms (journals, taxes names...) present into the localizations are **not** translatable and the remaining ones (e.g. report names) are usually not in English and not translated (it's ok to just copy the source in your translation).
