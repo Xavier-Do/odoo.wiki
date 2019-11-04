@@ -106,6 +106,7 @@ XML files (views, menus, default data, etc.) should only be changed if inevitabl
 * It is fine if a bugfix requires an explicit update, as long as it is safe for users who are not aware of it and do not perform the update.
 * A bugfix must not require updating the source code of 2 different modules at the same time.
 * Critical security fixes must not depend on an explicit module update to take effect, they must work with a simple pull + restart
+* Introducing new source terms (error messages, mail templates, view elements, etc.) should be reflected in the source terms of the module as explained [here](https://github.com/odoo/odoo/wiki/Translations#adding-new-terms-when-suggesting-fixes-in-stable-versions)
 
 How can I translate Odoo in my language?
 ----------------------------------------
