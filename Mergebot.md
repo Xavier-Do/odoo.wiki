@@ -5,6 +5,7 @@ Runbotmerge aka Merge Bot can be found [here](https://github.com/odoo/runbot/tre
 
 The merge bot is a tool to orchestrate pull requests merging into the stable branches of Odoo.
 
+[[_TOC_]]
 
 Odoo workflow
 -------------
