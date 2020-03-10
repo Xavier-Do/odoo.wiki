@@ -1,1 +1,1 @@
-Mergebot.md
+See [[Mergebot]].
