@@ -1,7 +1,15 @@
+* [Mergebot Workflow](#odoo-workflow)
+  * [For developers](#for-a-developer)
+  * [For reviewers](#for-a-reviewer)
+  * [Commands](#available-commands)
+    * [Merge mode configuration](#merge-modes)
+* [Forward Port Workflow](#forward-port)
+  * [Commands](#commands)
+  * [Conflict](#interrupted-chain)
+  * [Edition of a forward-port PR](#edition)
+
 Introduction
 ------------
-
-Runbotmerge aka Merge Bot can be found [here](https://github.com/odoo/runbot/tree/master/runbot_merge)
 
 The merge bot is a tool to orchestrate pull requests merging into the stable branches of Odoo.
 
@@ -13,13 +21,14 @@ Odoo workflow
 2. Squash appropriate commits to keep only meaningful ones
 3. Write commit messages respecting the [commit guidelines](https://www.odoo.com/documentation/master/reference/guidelines.html#commit-message-structure)
 4. If your PR contains more than one commit, clean the pull request description to match the [commit guidelines](https://www.odoo.com/documentation/master/reference/guidelines.html#commit-message-structure) too (it will be used as the merge commit message)
-5. Ask a review to one of the authorized reviewer 
+5. Ask a review to one of the authorized reviewer
 
 ### For a reviewer
 
 1. Review the pull request (actually a mandatory step).
 2. If there are multiple reviews requested, you can use Github's "Approve", otherwise skip to next step.
-3. If all reviewers have approved, either use `review` or `delegate`, to start the merging process.
+3. If all reviewers have approved, either use `review+` or `delegate`, to start the merging process.
+4. If the PR contains multiple commits, [configure its integration mode](#merge-modes)
 
 Available Commands
 ------------------
@@ -44,11 +53,16 @@ A command string is a line **starting** with the mergebot's name (**robodoo**, `
   removes approval from a PR, allows un-reviewing a PR in error (staging
   failed) so it can be updated and re-submitted
 
-* **delegate+/delegate=<users>**
-  adds either PR author or the specified (github) users as authorised
+  if a PR is staged and unreviewed, the staging is cancelled
 
-  reviewers for this PR. `<users>` is a comma-separated list of
-  github usernames (no @), can be used by reviewers
+* **delegate=<users>**
+  adds the specified users as reviewers for this pull request. Can be used by
+  reviewers
+
+  `<users>` is a comma-separated list of github usernames (no `@` prefix)
+
+* **delegate+**
+  shortcut for `delegate=<pr-author>`
 
 * **p(riority)=2|1|0**
 
@@ -56,25 +70,31 @@ A command string is a line **starting** with the mergebot's name (**robodoo**, `
   lower-priority PRs are selected first and batched together, can be
   used by reviewers
 
-When a PR contains more than one commit, a merge method has to be chosen.
-The following three commands are available to choose the merge method.
+  * priority 2 (the default) means the PR will be staged after other priorities
+    *and splits*
+  * priority 1 means the PR will be staged before splits
+  * priority 0 is similar to priority 1 but stages without needing approval
+    (review) or runbot to pass on the PR, "unreviewing" (`r-`) such a PR
+    automatically re-sets it to `p=1`
 
+### merge modes
+
+When a PR contains more than one commit, a merge method has to be selected:
 * **merge**
 
-  sets the merge method to 'merge'
-  creates a regular merge commit without rebasing
-  the PR title and body are used to create the commit message
+  integrates the PR via a regular merge commit, without rebasing, the PR title
+  and body are used to create the message of the merge commit
 
 * **rebase-merge**
 
-  sets the merge method to 'rebase-merge'
-  rebase and the creates a merge commit
-  the PR title and body are used to create the commit message
+  rebases the PR then integrates it via a regular merge commit, the PR title and
+  body are used to create the message of the merge commit
 
 * **rebase-ff**
 
-  rebase and fast-forward the commits
-  same as when there is a single commit in the PR
+  rebases the PR then integrates it via a fast-forward (all the commits of
+  the PR are copied to the target), this is the behaviour when the PR has a
+  single commit as well
 
 Examples
 --------
@@ -83,7 +103,7 @@ Examples
 
 1. @alice creates a PR, write a good commit message and asks a review to @bob
 2. @bob writes a message to approve the PR
-   
+
    > robodoo review+
 3. @robodoo rebases and merges the PR
 
@@ -95,7 +115,7 @@ Examples
    > robodoo delegate=carol
 3. @carol agrees with the PR and approves
 
-   > robodoo r+ :+1: 
+   > robodoo r+ :+1:
 4. @robodoo rebases and merges the PR
 
 ### Error
@@ -190,7 +210,10 @@ Forward-port
 
 A branch should target the [lowest version](https://github.com/odoo/odoo/wiki/Contributing#against-which-version-should-i-submit-a-patch) where the bug is reproducible and then be forward ported to upper versions.
 
-The forward ports are automatically created by the bot @fw-odoo once your PR is merged. The following commands need to be specified _before_ the merge, otherwise the SimonisBot will not take them into account.
+The forward ports are automatically created by [`@fw-bot`](https://github.com/fw-bot) once your PR is merged. The following commands need to be specified _before_ the merge, otherwise the bot can not take them into account.
+
+Forward-ported pull-requests automatically get the same [merge mode](#merge-modes)
+as their original.
 
 #### Commands
 
@@ -198,13 +221,13 @@ The forward ports are automatically created by the bot @fw-odoo once your PR is 
 
   To use on the original PR before it is merged.
 
-  Allows setting a forward port limit (e.g. `up to 12.0`), by default a pull request is forward-ported to all still-supported later versions.
+  Allows setting a forward port limit (e.g. `up to 12.0`), by default a pull request is forward-ported to all still-supported later versions. The limit is *inclusive*.
 
   Forward-port can be disabled by providing the original PR's target as limit e.g. if the PR was created targeting 10.0, specifying `up to 10.0` will not do any forward-porting.
 
 * **ignore**
 
-  To use on the original PR before it is merged. Allows disabling forward-port of this PR (similar to specifying *up to `<pr target>`*)
+  To use on the original PR before it is merged. Disables the forward-port of this PR (similar to specifying *up to `<pr target>`*)
 
 * **r+**
 
@@ -228,7 +251,33 @@ The forward ports are automatically created by the bot @fw-odoo once your PR is 
 9. Every forward port PR, from v11.3 to v12.3 will be merged
 
 ### Interrupted chain
-If your forward-port chain blocks at some point (typically because the rebase has conflict), the chain will be interrupted. In that case, solve the conflict and force-push on the branch where it happened - then, ping our dearest @robodoo r+ to merge it. The forward-port chain will then restart _from that PR_.
+If runbot fails on a forward-port PR, the chain will get interrupted as the bot
+awaits further action.
+
+If this is a false-positive runbot failure, you can just *rebuild*, as soon as
+runbot succeeds the forward-port will continue as if nothing had happened.
+
+If this is a real failure, you will need to [edit the pull-request](#edition).
+
+### Conflict
+If a conflict occurs while creating a forward-port PR, the chain will get
+*broken*, you [will have to edit it](#edition) to resolve the conflict, either
+in-place if there is a single commit or doing your own cherry-pick to re-do the
+forward-port resolving the conflicts.
+
+Alternatively, the pull request can be closed (and ignored) if it turns out
+redundant or unnecessary from this point onwards.
+
+### Edition
+A forward-port pull-request can be *edited* by pushing commits to it (either
+pushing new commits or editing and force-pushing commits). This puts the
+pull-request into a *semi-manual mode*:
+
+* the pull-request will have to be approved via the *merge bot*
+* the forward-port process will then resume up to the limit originally configured
+  (if any)
+* if the edited pull-request already has forward-port descendants, those
+  descendants will automatically get updated to match
 
 #### Example:
 1. Create a branch in v11, create a PR and r+ it
