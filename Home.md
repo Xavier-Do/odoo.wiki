@@ -3,7 +3,7 @@
 * [[Contributing]]
 * [Translating](https://github.com/odoo/odoo/wiki/Translations)
 * [Technical Documentation](https://www.odoo.com/documentation/13.0/)
-* [[Mergebot and Forwardbot]]
+* [[Mergebot and Forwardbot|Mergebot]]
 
 **Useful pull request filters**
 
