@@ -77,6 +77,15 @@ A command string is a line **starting** with the mergebot's name (**robodoo**, `
     (review) or runbot to pass on the PR, "unreviewing" (`r-`) such a PR
     automatically re-sets it to `p=1`
 
+* **override=<status>**
+
+  Allows overriding whatever status was automatically generated for a branch.
+  The override is persistently linked to the pull request, status updates on the
+  PR will be ignored.
+
+  Override rights must be configured individually on partners, they are independent 
+  from the general review rights.
+
 ### merge modes
 
 When a PR contains more than one commit, a merge method has to be selected:
