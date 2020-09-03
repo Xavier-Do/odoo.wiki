@@ -25,16 +25,15 @@ This internal page contains guidelines for outside contributors helping with the
 | @ged-odoo            | Discuss, Web client / JS **[Framework](https://github.com/odoo/odoo/labels/Framework)**, Studio            |
 | @aab-odoo            | Web client, IM/Livechat, Studio             |
 | @aku-odoo            | Discuss                                     |
-| @tde-banana-odoo     | Marketing (CRM, Mail, mass_mailing, e-learning)|
+| @tde-banana-odoo     | Sale/Marketing (CRM, Mail, mass_mailing, e-learning)|
 | @tivisse             | **Services** (project, timesheet, planning) |
 | @tivisse             | **HR** (hr_*, lunch, ...)                   |
 | @jke-be              | **website** _(sale\|forum\|blog\|...)       |
 | @mart-e              | **Internationalization**, Access Rights, Documentation, Gamification |
-| @sle-odoo            | **Logistics**, MRP, Reports                 |
+| @amoyaux             | **Logistics**, MRP, Reports                 |
 | @adr-odoo            | **Mobile App**                              |
 | @qsm-odoo            | LESS/CSS themes, **Web Editor**             |
 | @KangOl              | Migrations, OAuth                       |
-| @fgi-odoo            | Usability, On-boarding                  |
 | @csn-odoo            | **Accounting**, Yodlee/Plaid integration    |
 | @rim-odoo            | Shipping integration (DHL, Fedex, ...)  |
 | @pimodoo             | Point Of Sale                           |
@@ -44,7 +43,6 @@ This internal page contains guidelines for outside contributors helping with the
 | @d-fence             | Install packages, Docker images         |
 | @amigrave @rim-odoo @icallhimtest @beledouxdenis | Odoo.sh |
 | @qle-odoo            | **IoT**                                 |
-| @dbo-odoo            | **Sales** (subscription, rental, ...), payment, sign |
 | ...                  | ... Feel free to amend...               |
 
 
