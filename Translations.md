@@ -24,7 +24,6 @@ Links to the current Odoo translations:
 * [Version 13.0](https://www.transifex.com/projects/p/odoo-13/)
 * [Version 12.0](https://www.transifex.com/projects/p/odoo-12/)
 * [Version 11.0](https://www.transifex.com/projects/p/odoo-11/)
-* [Version 10.0](https://www.transifex.com/projects/p/odoo-10/)
 * [Development version](https://www.transifex.com/projects/p/odoo-master/)
 * [Documentation 13.0](https://www.transifex.com/projects/p/odoo-13-doc/)
 * [Documentation 12.0](https://www.transifex.com/projects/p/odoo-12-doc/)
