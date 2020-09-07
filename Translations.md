@@ -20,6 +20,7 @@ Transifex provides a web-based translation interface, which can be used to trans
 After registering on Transifex, you can access the translations for any Odoo project on the [**organisation page**](https://www.transifex.com/organization/odoo)
 
 Links to the current Odoo translations:
+* [Version 14.0](https://www.transifex.com/projects/p/odoo-14/)
 * [Version 13.0](https://www.transifex.com/projects/p/odoo-13/)
 * [Version 12.0](https://www.transifex.com/projects/p/odoo-12/)
 * [Version 11.0](https://www.transifex.com/projects/p/odoo-11/)
