@@ -74,7 +74,7 @@ Making Pull Requests
 Against which version should I submit a patch?
 ----------------------------------------------
 
-|What                              |11.0|12.0|14.0|14.0|master|
+|What                              |11.0|12.0|13.0|14.0|master|
 |----------------------------------|----|---|----|----|------|
 |Bug fix                           |❌   |✓  |✓   |✓   |❌     |
 |Localizations                     |❌   |✓  |✓   |✓   |✓     |
