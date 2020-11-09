@@ -238,6 +238,11 @@ as their original.
 
   To use on the original PR before it is merged. Disables the forward-port of this PR (similar to specifying *up to `<pr target>`*)
 
+* **close**
+
+  Allows closing forward-port pull requests if you're the author of the original,
+  even if you can't normally close PRs (no write access to the repository).
+
 * **r+**
 
   To be done on the last PR that has to be merged.
