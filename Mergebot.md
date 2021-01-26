@@ -55,13 +55,15 @@ A command string is a line **starting** with the mergebot's name (**robodoo**, `
 
   if a PR is staged and unreviewed, the staging is cancelled
 
-* **delegate=<users>**
+* **delegate=\<users\>**
+
   adds the specified users as reviewers for this pull request. Can be used by
   reviewers
 
   `<users>` is a comma-separated list of github usernames (no `@` prefix)
 
 * **delegate+**
+
   shortcut for `delegate=<pr-author>`
 
 * **p(riority)=2|1|0**
@@ -77,14 +79,14 @@ A command string is a line **starting** with the mergebot's name (**robodoo**, `
     (review) or runbot to pass on the PR, "unreviewing" (`r-`) such a PR
     automatically re-sets it to `p=1`
 
-* **override=<status>**
+* **override=\<status\>**
 
   Allows overriding whatever status was automatically generated for a branch.
   The override is persistently linked to the pull request, status updates on the
-  PR will be ignored.
+  PR will be ignored. Example: `override=ci/security`
 
-  Override rights must be configured individually on partners, they are independent 
-  from the general review rights.
+  Override rights must be configured individually on users, for each status to be overridden ;
+  they are purposely independent from general review rights.
 
 ### merge modes
 
