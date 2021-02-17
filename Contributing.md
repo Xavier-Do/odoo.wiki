@@ -95,16 +95,15 @@ Changes in stable series must respect these guidelines:
 * Keep changes to a minimum: stable patches must have a good value/risk ratio. If risk is too high or value too low, it must not be merged at all in stable (rather in the development series)
 * No "improvement" (technical or functional) should be done in stable, they typically have a very low value/risk ratio. Often, the functional coverage is voluntarily limited.
 * No purely cosmetic changes (formatting, pep8, etc.)
-* No change in the signature of public methods on model (methods not starting with an underscore)
+* No change in the signature of public methods on model (methods not starting with an underscore), as they are part of the public API used by integrated systems
+* No change in the signature of private methods as much as possible, as they can be overridden in extension modules, which will easily break when the signature changes.
 * No data model change: stored columns definitions must not be altered in incompatible manners under any circumstances (no addition / removal / incompatible type change)
 * Limited, compatible changes such as changing `ondelete` rules or `size` parameters are allowed when necessary.
 * For non-compatible change, in extreme cases an extra auto-install module could be added in order to automatically patch new installations without breaking existing ones
-* No change to the XML IDs of existing module data, and no deletion of module data records that may be referenced by user data in existing databases, unless the changes are absolutely essential and the records were in "noupdate" mode initially.
-* No change in the structure of workflows (new/relocated activities/transitions) unless the change is 100% safe for existing records and does not break anything with or without update.
+* No change to the XML IDs of existing module data, and no deletion of module data records that may be referenced by user data in existing databases, unless the changes are absolutely essential and the records were in `noupdate` mode initially.
 * Non-stored function fields may be added if it is really necessary.
-XML files (views, menus, default data, etc.) should only be changed if inevitable. When changed, the change must not be mandatory, i.e. the Python code must not depend on the change.
+* XML files (views, menus, default data, etc.) should only be changed if inevitable. When changed, the change must not be mandatory, i.e. the Python code must not depend on the change.
 * It is fine if a bugfix requires an explicit update, as long as it is safe for users who are not aware of it and do not perform the update.
-* A bugfix must not require updating the source code of 2 different modules at the same time.
 * Critical security fixes must not depend on an explicit module update to take effect, they must work with a simple pull + restart
 * Introducing new source terms (error messages, mail templates, view elements, etc.) should be reflected in the source terms of the module as explained [here](https://github.com/odoo/odoo/wiki/Translations#adding-new-terms-when-suggesting-fixes-in-stable-versions)
 
