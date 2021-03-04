@@ -132,14 +132,14 @@ Examples
 ### Error
 
 1. @alice creates a PR, writes a good commit message and asks a review to @bob
-2. @bob approves the PR
+2. @bob approves the PR with `r+`
 3. @robodoo tries to merge it but it fails (e.g. test fail or conflict after rebase); it posts a message on PR
 
    > Staging failed: ci/runbot failed on 4a0b13ed923
 4. @alice corrects the PR
-5. @bob asks to retry
+5. As the content has changed, @bob validates again the PR
 
-   > robodoo retry please
+   > robodoo r+ please
 6. @robodoo rebases and merges the PR
 
 ### Merge a community's contribution
