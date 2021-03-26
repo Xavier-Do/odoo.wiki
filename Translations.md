@@ -94,8 +94,8 @@ When will my translations appear in the software (or in GitHub)?
 Submitted translations are then pulled regularly in the Odoo source code, and will therefore appear automatically in the source code of Odoo stable branches and Odoo installation packages ([nightly builds](https://nightly.odoo.com)).  
 The expected synchronization frequency is as follows:
 
- * **12.0**, **11.0** and **10.0:** weekly (on Sundays)
- * **9.0:** monthly
+ * **14.0**, **13.0** and **12.0:** weekly (on Sundays)
+ * **11.0:** monthly
 
 Is it possible to modify master terms in Odoo?
 ----------------------------------------------
