@@ -25,10 +25,10 @@ Links to the current Odoo translations:
 * [Version 12.0](https://www.transifex.com/projects/p/odoo-12/)
 * [Version 11.0](https://www.transifex.com/projects/p/odoo-11/)
 * [Development version](https://www.transifex.com/projects/p/odoo-master/)
+* [Documentation 14.0](https://www.transifex.com/projects/p/odoo-14-doc/)
 * [Documentation 13.0](https://www.transifex.com/projects/p/odoo-13-doc/)
 * [Documentation 12.0](https://www.transifex.com/projects/p/odoo-12-doc/)
 * [Documentation 11.0](https://www.transifex.com/projects/p/odoo-11-doc/)
-* [Documentation 10.0](https://www.transifex.com/projects/p/odoo-10-doc/)
 
 ![transifex-project](https://user-images.githubusercontent.com/564822/44791066-19754400-aba1-11e8-91cc-f97fc86f74b8.png)
 
